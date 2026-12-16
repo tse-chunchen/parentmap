@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:22:09.585Z",
+ "generated": "2026-12-16T21:32:14.024Z",
  "window": {
   "start": "2026-12-16",
   "end": "2027-01-15"
@@ -922,12 +922,12 @@
      "end": "2027-01-08 19:00:00"
     },
     {
-     "start": "2027-01-09 09:00:00",
-     "end": "2027-01-09 19:00:00"
+     "start": "2027-01-08 09:00:00",
+     "end": "2027-01-08 19:00:00"
     },
     {
-     "start": "2027-01-10 09:00:00",
-     "end": "2027-01-10 19:00:00"
+     "start": "2027-01-09 09:00:00",
+     "end": "2027-01-09 19:00:00"
     },
     {
      "start": "2027-01-11 09:00:00",
@@ -1227,10 +1227,6 @@
      "end": "2026-12-27 17:00:00"
     },
     {
-     "start": "2026-12-28 09:00:00",
-     "end": "2026-12-28 17:00:00"
-    },
-    {
      "start": "2026-12-29 09:00:00",
      "end": "2026-12-29 17:00:00"
     },
@@ -1371,10 +1367,6 @@
     {
      "start": "2026-12-27 09:00:00",
      "end": "2026-12-27 17:00:00"
-    },
-    {
-     "start": "2026-12-28 09:00:00",
-     "end": "2026-12-28 17:00:00"
     },
     {
      "start": "2026-12-29 09:00:00",
@@ -1625,10 +1617,6 @@
      "end": "2026-12-27 20:00:00"
     },
     {
-     "start": "2026-12-28 09:30:00",
-     "end": "2026-12-28 20:00:00"
-    },
-    {
      "start": "2026-12-30 09:30:00",
      "end": "2026-12-30 20:00:00"
     },
@@ -1665,12 +1653,12 @@
      "end": "2027-01-08 20:00:00"
     },
     {
-     "start": "2027-01-09 09:30:00",
-     "end": "2027-01-09 20:00:00"
+     "start": "2027-01-08 09:30:00",
+     "end": "2027-01-08 20:00:00"
     },
     {
-     "start": "2027-01-10 09:30:00",
-     "end": "2027-01-10 20:00:00"
+     "start": "2027-01-09 09:30:00",
+     "end": "2027-01-09 20:00:00"
     },
     {
      "start": "2027-01-11 09:30:00",
@@ -1731,10 +1719,6 @@
     {
      "start": "2026-12-23 09:30:00",
      "end": "2026-12-23 11:30:00"
-    },
-    {
-     "start": "2026-12-28 09:30:00",
-     "end": "2026-12-28 11:30:00"
     },
     {
      "start": "2026-12-30 09:30:00",
@@ -3736,6 +3720,10 @@
      "end": "2026-12-27 16:00:00"
     },
     {
+     "start": "2026-12-27 12:00:00",
+     "end": "2026-12-27 16:00:00"
+    },
+    {
      "start": "2026-12-30 12:00:00",
      "end": "2026-12-30 16:00:00"
     },
@@ -3874,6 +3862,10 @@
      "end": "2026-12-27 22:30:00"
     },
     {
+     "start": "2026-12-27 12:00:00",
+     "end": "2026-12-27 22:30:00"
+    },
+    {
      "start": "2026-12-28 12:00:00",
      "end": "2026-12-28 22:30:00"
     },
@@ -3918,16 +3910,16 @@
      "end": "2027-01-07 22:30:00"
     },
     {
+     "start": "2027-01-07 12:00:00",
+     "end": "2027-01-07 22:30:00"
+    },
+    {
      "start": "2027-01-08 12:00:00",
      "end": "2027-01-08 22:30:00"
     },
     {
-     "start": "2027-01-09 12:00:00",
-     "end": "2027-01-09 22:30:00"
-    },
-    {
-     "start": "2027-01-10 12:00:00",
-     "end": "2027-01-10 22:30:00"
+     "start": "2027-01-08 12:00:00",
+     "end": "2027-01-08 22:30:00"
     }
    ],
    "lat": 48.0656302,
@@ -4441,6 +4433,14 @@
      "end": "2027-01-07 20:00:00"
     },
     {
+     "start": "2027-01-07 14:00:00",
+     "end": "2027-01-07 20:00:00"
+    },
+    {
+     "start": "2027-01-08 14:00:00",
+     "end": "2027-01-08 20:00:00"
+    },
+    {
      "start": "2027-01-08 14:00:00",
      "end": "2027-01-08 20:00:00"
     },
@@ -4797,12 +4797,12 @@
      "end": "2027-01-07 21:00:00"
     },
     {
-     "start": "2027-01-08 16:00:00",
-     "end": "2027-01-08 21:00:00"
+     "start": "2027-01-07 16:00:00",
+     "end": "2027-01-07 21:00:00"
     },
     {
-     "start": "2027-01-09 16:00:00",
-     "end": "2027-01-09 21:00:00"
+     "start": "2027-01-08 16:00:00",
+     "end": "2027-01-08 21:00:00"
     },
     {
      "start": "2027-01-10 16:00:00",
@@ -6488,10 +6488,6 @@
     {
      "start": "2026-12-24 09:00:00",
      "end": "2026-12-24 21:00:00"
-    },
-    {
-     "start": "2026-12-28 09:00:00",
-     "end": "2026-12-28 21:00:00"
     },
     {
      "start": "2026-12-29 09:00:00",
@@ -8205,6 +8201,10 @@
      "end": "2027-01-08 17:30:00"
     },
     {
+     "start": "2027-01-08 08:30:00",
+     "end": "2027-01-08 17:30:00"
+    },
+    {
      "start": "2027-01-15 08:30:00",
      "end": "2027-01-15 17:30:00"
     }
@@ -8554,6 +8554,10 @@
      "end": "2027-01-08 12:00:00"
     },
     {
+     "start": "2027-01-08 10:00:00",
+     "end": "2027-01-08 12:00:00"
+    },
+    {
      "start": "2027-01-15 10:00:00",
      "end": "2027-01-15 12:00:00"
     }
@@ -8678,6 +8682,10 @@
     {
      "start": "2027-01-01 12:00:00",
      "end": "2027-01-01 20:00:00"
+    },
+    {
+     "start": "2027-01-08 12:00:00",
+     "end": "2027-01-08 20:00:00"
     },
     {
      "start": "2027-01-08 12:00:00",
@@ -8908,6 +8916,10 @@
     {
      "start": "2026-12-25 14:30:00",
      "end": "2026-12-25 22:00:00"
+    },
+    {
+     "start": "2027-01-08 14:30:00",
+     "end": "2027-01-08 22:00:00"
     },
     {
      "start": "2027-01-08 14:30:00",
@@ -11956,14 +11968,6 @@
     {
      "start": "2027-01-03 12:00:00",
      "end": "2027-01-03 13:00:00"
-    },
-    {
-     "start": "2027-01-09 12:00:00",
-     "end": "2027-01-09 13:00:00"
-    },
-    {
-     "start": "2027-01-10 12:00:00",
-     "end": "2027-01-10 13:00:00"
     }
    ],
    "lat": 48.0197794,
@@ -12016,14 +12020,6 @@
     {
      "start": "2027-01-03 12:00:00",
      "end": "2027-01-03 18:00:00"
-    },
-    {
-     "start": "2027-01-09 12:00:00",
-     "end": "2027-01-09 18:00:00"
-    },
-    {
-     "start": "2027-01-10 12:00:00",
-     "end": "2027-01-10 18:00:00"
     }
    ],
    "lat": 47.6109217,
@@ -12375,10 +12371,6 @@
     {
      "start": "2027-01-02 13:00:00",
      "end": "2027-01-02 13:45:00"
-    },
-    {
-     "start": "2027-01-09 13:00:00",
-     "end": "2027-01-09 13:45:00"
     }
    ],
    "lat": 47.172291,
@@ -12540,10 +12532,6 @@
     {
      "start": "2027-01-03 14:00:00",
      "end": "2027-01-03 15:00:00"
-    },
-    {
-     "start": "2027-01-09 14:00:00",
-     "end": "2027-01-09 15:00:00"
     },
     {
      "start": "2027-01-10 14:00:00",
@@ -12730,10 +12718,6 @@
     {
      "start": "2027-01-02 14:15:00",
      "end": "2027-01-02 15:00:00"
-    },
-    {
-     "start": "2027-01-09 14:15:00",
-     "end": "2027-01-09 15:00:00"
     }
    ],
    "lat": 47.172291,
@@ -12866,10 +12850,6 @@
     {
      "start": "2027-01-03 15:00:00",
      "end": "2027-01-03 18:00:00"
-    },
-    {
-     "start": "2027-01-09 15:00:00",
-     "end": "2027-01-09 18:00:00"
     },
     {
      "start": "2027-01-10 15:00:00",
@@ -13412,10 +13392,6 @@
     {
      "start": "2027-01-03 10:00:00",
      "end": "2027-01-03 22:00:00"
-    },
-    {
-     "start": "2027-01-10 10:00:00",
-     "end": "2027-01-10 22:00:00"
     }
    ],
    "lat": 47.6119407,
@@ -13457,10 +13433,6 @@
     {
      "start": "2027-01-03 10:00:00",
      "end": "2027-01-03 20:00:00"
-    },
-    {
-     "start": "2027-01-10 10:00:00",
-     "end": "2027-01-10 20:00:00"
     }
    ],
    "lat": 47.0443138,
@@ -13570,10 +13542,6 @@
     {
      "start": "2027-01-03 10:00:00",
      "end": "2027-01-03 16:00:00"
-    },
-    {
-     "start": "2027-01-10 10:00:00",
-     "end": "2027-01-10 16:00:00"
     }
    ],
    "lat": 47.6035927,
@@ -13971,6 +13939,10 @@
     {
      "start": "2026-12-20 11:30:00",
      "end": "2026-12-20 21:00:00"
+    },
+    {
+     "start": "2026-12-27 11:30:00",
+     "end": "2026-12-27 21:00:00"
     },
     {
      "start": "2026-12-27 11:30:00",
@@ -16047,10 +16019,6 @@
     {
      "start": "2027-01-09 10:00:00",
      "end": "2027-01-09 16:00:00"
-    },
-    {
-     "start": "2027-01-10 10:00:00",
-     "end": "2027-01-10 16:00:00"
     }
    ],
    "lat": 48.4848484,
@@ -16254,6 +16222,38 @@
    "geoApprox": false
   },
   {
+   "id": 10091073,
+   "slug": "28903-2",
+   "title": "Mt. Rainier Guided Snowshoe Walk",
+   "url": "https://www.parentmap.com/calendar/28903-2/2026-12-27/",
+   "website": "https://www.nps.gov/mora/planyourvisit/winter-recreation.htm#CP_JUMP_142395",
+   "description": "Join a park ranger to learn the art of snowshoeing and discover how plants, animals, and people adapt to the challenging winter conditions at Mount Rainier. On this guided snowshoe experience, you will be led by park staff through lush evergreen forests and sweeping vistas in a winter wonderland. Ranger-guided snowshoe walks start for the season Saturday, December 26, 2026, for the 2026-2027 seaso",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/02/1770608605495-28903-217964395823-300x200.jpg",
+   "cost": "$30",
+   "free": false,
+   "categories": [
+    "Play + Recreation"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 419677,
+    "name": "Henry M. Jackson Memorial Visitor Center",
+    "address": "52807 Paradise Road E., Ashford, WA, 98304",
+    "city": "Ashford"
+   },
+   "region": "Pacific Northwest",
+   "occurrences": [
+    {
+     "start": "2026-12-27 11:00:00",
+     "end": "2026-12-27 13:00:00"
+    }
+   ],
+   "lat": 46.7544085,
+   "lng": -122.010932,
+   "geoApprox": true
+  },
+  {
    "id": 10089174,
    "slug": "amazing-bubble-man-4",
    "title": "The Amazing Bubble Man",
@@ -16277,6 +16277,10 @@
    },
    "region": "Eastside",
    "occurrences": [
+    {
+     "start": "2026-12-27 11:30:00",
+     "end": "2026-12-27 13:00:00"
+    },
     {
      "start": "2026-12-27 11:30:00",
      "end": "2026-12-27 13:00:00"
@@ -17314,12 +17318,12 @@
      "end": "2027-01-07 22:00:00"
     },
     {
-     "start": "2027-01-08 18:00:00",
-     "end": "2027-01-08 22:00:00"
+     "start": "2027-01-07 18:00:00",
+     "end": "2027-01-07 22:00:00"
     },
     {
-     "start": "2027-01-09 18:00:00",
-     "end": "2027-01-09 22:00:00"
+     "start": "2027-01-08 18:00:00",
+     "end": "2027-01-08 22:00:00"
     },
     {
      "start": "2027-01-10 18:00:00",
@@ -17916,12 +17920,12 @@
      "end": "2027-01-08 18:00:00"
     },
     {
-     "start": "2027-01-09 09:00:00",
-     "end": "2027-01-09 18:00:00"
+     "start": "2027-01-08 09:00:00",
+     "end": "2027-01-08 18:00:00"
     },
     {
-     "start": "2027-01-10 09:00:00",
-     "end": "2027-01-10 18:00:00"
+     "start": "2027-01-09 09:00:00",
+     "end": "2027-01-09 18:00:00"
     },
     {
      "start": "2027-01-11 09:00:00",
@@ -17983,10 +17987,6 @@
     {
      "start": "2027-01-09 10:00:00",
      "end": "2027-01-09 20:00:00"
-    },
-    {
-     "start": "2027-01-10 10:00:00",
-     "end": "2027-01-10 20:00:00"
     }
    ],
    "lat": 47.5951452,
@@ -18137,16 +18137,16 @@
      "end": "2027-01-07 19:30:00"
     },
     {
+     "start": "2027-01-07 12:00:00",
+     "end": "2027-01-07 19:30:00"
+    },
+    {
      "start": "2027-01-08 12:00:00",
      "end": "2027-01-08 19:30:00"
     },
     {
-     "start": "2027-01-09 12:00:00",
-     "end": "2027-01-09 19:30:00"
-    },
-    {
-     "start": "2027-01-10 12:00:00",
-     "end": "2027-01-10 19:30:00"
+     "start": "2027-01-08 12:00:00",
+     "end": "2027-01-08 19:30:00"
     },
     {
      "start": "2027-01-11 12:00:00",
@@ -18245,12 +18245,12 @@
      "end": "2027-01-07 16:30:00"
     },
     {
-     "start": "2027-01-08 16:00:00",
-     "end": "2027-01-08 16:30:00"
+     "start": "2027-01-07 16:00:00",
+     "end": "2027-01-07 16:30:00"
     },
     {
-     "start": "2027-01-09 16:00:00",
-     "end": "2027-01-09 16:30:00"
+     "start": "2027-01-08 16:00:00",
+     "end": "2027-01-08 16:30:00"
     },
     {
      "start": "2027-01-10 16:00:00",
@@ -18374,10 +18374,6 @@
      "end": "2027-01-08 20:00:00"
     },
     {
-     "start": "2027-01-09 19:00:00",
-     "end": "2027-01-09 20:00:00"
-    },
-    {
      "start": "2027-01-10 14:00:00",
      "end": "2027-01-10 15:00:00"
     },
@@ -18492,6 +18488,10 @@
     {
      "start": "2027-01-06 15:30:00",
      "end": "2027-01-06 22:00:00"
+    },
+    {
+     "start": "2027-01-07 15:30:00",
+     "end": "2027-01-07 22:00:00"
     },
     {
      "start": "2027-01-07 15:30:00",
@@ -18660,12 +18660,50 @@
      "end": "2027-01-07 17:00:00"
     },
     {
+     "start": "2027-01-07 15:30:00",
+     "end": "2027-01-07 17:00:00"
+    },
+    {
      "start": "2027-01-14 15:30:00",
      "end": "2027-01-14 17:00:00"
     }
    ],
    "lat": 47.536972,
    "lng": -122.2787005,
+   "geoApprox": false
+  },
+  {
+   "id": 478624,
+   "slug": "free-sunshine-music-together-sample-class-rhythm-kids-age-5-8-3",
+   "title": "Free Sunshine Music Together Sample Class – Rhythm Kids! (age 5-8)",
+   "url": "https://www.parentmap.com/calendar/free-sunshine-music-together-sample-class-rhythm-kids-age-5-8-3/",
+   "website": "https://www.sunshinemusictogether.com/demos.aspx?mode=G",
+   "description": "Sunshine Music Together, the eight-time Golden Teddy Award Winner for Best Music Program in Seattle, is taking registrations now for the next Rhythm Kids session! You’re invited to try a FREE class before the start of the winter session – reserve your spot at https://bit.ly/SunshineMusicTogetherDemo. Music Together is a research-based, internationally recognized early-childhood music development p",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/RK27-web-1-300x200.jpg",
+   "cost": "FREE",
+   "free": true,
+   "categories": [
+    "Arts + Culture"
+   ],
+   "ages": [
+    "Elementary"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 411256,
+    "name": "Sunshine Music Together – West Seattle Studio",
+    "address": "9131 California Ave SW Seattle, Seattle, WA, 98136",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-07 17:30:00",
+     "end": "2027-01-07 18:15:00"
+    }
+   ],
+   "lat": 47.5217017,
+   "lng": -122.3878878,
    "geoApprox": false
   },
   {
@@ -18697,12 +18735,89 @@
      "end": "2027-01-08 23:00:00"
     },
     {
+     "start": "2027-01-08 10:00:00",
+     "end": "2027-01-08 23:00:00"
+    },
+    {
      "start": "2027-01-15 15:30:00",
      "end": "2027-01-15 23:00:00"
     }
    ],
    "lat": 47.6119407,
    "lng": -122.2043878,
+   "geoApprox": false
+  },
+  {
+   "id": 10091047,
+   "slug": "guided-snowshoe-hike-lake-easton-state-park",
+   "title": "Guided Snowshoe Hike at Lake Easton State Park",
+   "url": "https://www.parentmap.com/calendar/guided-snowshoe-hike-lake-easton-state-park/2027-01-08/",
+   "website": "https://parks.wa.gov/find-activities/event-calendar",
+   "description": "Lake Easton, Cle Elum Depot staff-led hikes: Fridays, Dec. 25 to March 27, 10 a.m. 2-mile snowshoe hikes at Lake Easton. Hikes leave from the amphitheater. A One-day Sno-Park permit, or seasonal permit with special groomed sticker is required to park. Saturdays, Dec. 26 to March 28, 10 a.m. 3-mile hike and historic talk from South Cle Elum Depot. Discover Pass is required to park. Inclement weathe",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185139883-girl-snowshoe-istock_0-b8f0377cdabd-300x200.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Play + Recreation",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 419864,
+    "name": "Lake Easton State Park",
+    "address": "150 Lake Easton State Park Rd, Easton, WA, 98925",
+    "city": "Easton"
+   },
+   "region": "Pacific Northwest",
+   "occurrences": [
+    {
+     "start": "2027-01-08 10:00:00",
+     "end": "2027-01-08 12:00:00"
+    },
+    {
+     "start": "2027-01-09 10:00:00",
+     "end": "2027-01-09 12:00:00"
+    }
+   ],
+   "lat": 47.2425156,
+   "lng": -121.1870379,
+   "geoApprox": false
+  },
+  {
+   "id": 10087264,
+   "slug": "free-sunshine-music-together-sample-class-age-0-5-7",
+   "title": "Free Sunshine Music Together Sample Class (age 0-5)",
+   "url": "https://www.parentmap.com/calendar/free-sunshine-music-together-sample-class-age-0-5-7/2027-01-08/",
+   "website": "https://www.sunshinemusictogether.com/demos.aspx?mode=G",
+   "description": "Sunshine Music Together, the eight-time Golden Teddy Award Winner for Best Music Program in Seattle, is taking registrations now for their winter session! Try a FREE class before the start of the winter session – reserve your spot at https://www.sunshinemusictogether.com/demos.aspx Music Together is a research-based, internationally recognized early-childhood music development program for children",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/06_MT-Photo-Family_Y9A2861_print-200x300.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Arts + Culture",
+    "Parent + Caregiver"
+   ],
+   "ages": [
+    "Baby",
+    "Toddlers + Preschoolers"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 412126,
+    "name": "Sunshine Music Together – Green Lake Studio",
+    "address": "6600 1st Avenue NE, Seattle, WA, 98115",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-08 10:30:00",
+     "end": "2027-01-08 11:15:00"
+    }
+   ],
+   "lat": 47.6777364,
+   "lng": -122.32817,
    "geoApprox": false
   },
   {
@@ -18807,6 +18922,76 @@
    "geoApprox": false
   },
   {
+   "id": 450312,
+   "slug": "rick-steves-travel-as-a-political-act",
+   "title": "Rick Steves: Travel as a Political Act",
+   "url": "https://www.parentmap.com/calendar/rick-steves-travel-as-a-political-act/",
+   "website": "https://www.washingtoncenter.org/event/rick-steves-travel-as-a-political-act-2027-01-08/",
+   "description": "Guidebook author and TV host Rick Steves believes there’s more to travel than good food and fun in the sun. By venturing out of their comfort zone, travelers can gain an empathy for the other 96 percent of humanity and a better understanding of the interconnectedness of today’s world. In this provocative slideshow lecture, Rick draws from lessons learned while exploring Europe, Central America, As",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/08/rick-steves-bern-switzerland-book-small-300x200.jpg",
+   "cost": "$33 – $70",
+   "free": false,
+   "categories": [
+    "Arts + Culture"
+   ],
+   "ages": [
+    "Tweens + Teens",
+    "Adults"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 415011,
+    "name": "Washington Center for the Performing Arts",
+    "address": "512 Washington St SE, Olympia, WA, 98501-1330",
+    "city": "Olympia"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-08 19:30:00",
+     "end": "2027-01-08 21:30:00"
+    }
+   ],
+   "lat": 47.0438762,
+   "lng": -122.8999303,
+   "geoApprox": false
+  },
+  {
+   "id": 482030,
+   "slug": "wild-wonder-winter-nature-art",
+   "title": "Wild & Wonder — Winter Nature Art",
+   "url": "https://www.parentmap.com/calendar/wild-wonder-winter-nature-art/",
+   "website": "https://www.back40outfitters.co/event-details/wild-wonder-winter-wildlife-helpers",
+   "description": "A hands-on winter nature art workshop for ages 6–12, part of Wild & Wonder — Little Hands. Big Adventures. All supplies are included. A parent or guardian must stay onsite. Limited to 25 children. No refunds or outside food or beverages. Save 10% on the full series or on individual registrations for families with multiple children. Discounts cannot be combined.",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/nature-232x300.jpg",
+   "cost": "$20",
+   "free": false,
+   "categories": [
+    "Arts + Culture"
+   ],
+   "ages": [
+    "Elementary",
+    "Tweens + Teens"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 482035,
+    "name": "Back 40 Outfitters",
+    "address": "205 W Meeker St, Kent, WA, 98032",
+    "city": "Kent"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-09 09:00:00",
+     "end": "2027-01-09 10:00:00"
+    }
+   ],
+   "lat": 47.3816756,
+   "lng": -122.2339176,
+   "geoApprox": false
+  },
+  {
    "id": 419382,
    "slug": "family-nature-walk-winter-wonderland-tacoma-nature-center",
    "title": "Family Nature Walk: Winter Wonderland at Tacoma Nature Center",
@@ -18904,6 +19089,41 @@
    "geoApprox": false
   },
   {
+   "id": 10087809,
+   "slug": "open-house-at-the-seattle-preschool-lake-city",
+   "title": "Open House at The Seattle Preschool, Lake City",
+   "url": "https://www.parentmap.com/calendar/open-house-at-the-seattle-preschool-lake-city/2027-01-09/",
+   "website": "https://theseattlepreschool.com/",
+   "description": "At The Seattle Preschool, located inside Seattle Gymnastics Academy, we offer a movement-centered approach to early learning – utilizing gymnastics and play to support and elevate the academic curriculum. We strive to offer a holistic and empathetic approach to early learning, for the mind and body. Each day includes movement through gymnastics-based physical activity; creating an environment in w",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/spslkcpic-225x300.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Education + Learning",
+    "Parent + Caregiver"
+   ],
+   "ages": [
+    "Toddlers + Preschoolers"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 479246,
+    "name": "The Seattle Preschool at SGA Lake City",
+    "address": "12739 28th Ave NE, Seattle, WA, 98125",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-09 10:00:00",
+     "end": "2027-01-09 11:30:00"
+    }
+   ],
+   "lat": 47.7213714,
+   "lng": -122.2978448,
+   "geoApprox": false
+  },
+  {
    "id": 10051435,
    "slug": "woodland-park-zoo-afternoon-tea-garden",
    "title": "Woodland Park Zoo Afternoon Tea in the Garden",
@@ -18937,137 +19157,75 @@
    "geoApprox": false
   },
   {
-   "id": 421744,
-   "slug": "mochi-tsuki-festival",
-   "title": "Mochi Tsuki Festival",
-   "url": "https://www.parentmap.com/calendar/mochi-tsuki-festival/",
-   "website": "https://bijac.org/event/mochi-tsuki-2026",
-   "description": "Come and learn about how mochi is made and why. Feel the thunderous drums of Seattle Kokon Taiko (11:45 and 2:00pm), learning some origami, and play the ancient strategy game of GO. Join in the group festival dancing and support our food vendors: Grillipinos and Sushiko. Thanks to grants and donations, you may attend at no cost. Great family event. Find updates on Facebook . Image sourced from eve",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189183332-mochi-tsuki-pic-3-b9b3e3a60e67-300x225.jpeg",
+   "id": 10087266,
+   "slug": "free-sunshine-music-together-sample-class-age-0-5-4",
+   "title": "Free Sunshine Music Together Sample Class (age 0-5)",
+   "url": "https://www.parentmap.com/calendar/free-sunshine-music-together-sample-class-age-0-5-4/2027-01-09/",
+   "website": "https://www.sunshinemusictogether.com/demos.aspx?mode=G",
+   "description": "Sunshine Music Together, the eight-time Golden Teddy Award Winner for Best Music Program in Seattle, is taking registrations now for their winter session! Try a FREE class before the start of the winter session – reserve your spot at https://www.sunshinemusictogether.com/demos.aspx Music Together is a research-based, internationally recognized early-childhood music development program for children",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/12_MT-Photo-MA_Y9A0312_print-200x300.jpg",
    "cost": "Free",
    "free": true,
    "categories": [
     "Arts + Culture",
-    "Festivals + Community"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411497,
-    "name": "Woodward Middle School",
-    "address": "9125 Sportsman Club Road NE, Bainbridge Island, WA, 98110",
-    "city": "Bainbridge Island"
-   },
-   "region": "Greater Puget Sound",
-   "occurrences": [
-    {
-     "start": "2027-01-09 11:00:00",
-     "end": "2027-01-09 15:00:00"
-    }
-   ],
-   "lat": 47.6453447,
-   "lng": -122.5289171,
-   "geoApprox": false
-  },
-  {
-   "id": 10089847,
-   "slug": "kids-snow-snowshoe-walk",
-   "title": "Kids in Snow Snowshoe Walk",
-   "url": "https://www.parentmap.com/calendar/kids-snow-snowshoe-walk/2027-01-09/",
-   "website": "https://www.discovernw.org/winter-snowshoe-program-at-snoqualmie-pass.html?Session_ID=4ee75042678ef85588c65c25f1a2b1c5",
-   "description": "This kid-paced snowshoe walk takes 1.5-2 hours and travels 1-1.5 miles. Enjoy a variety of fun activities including looking for animal tracks, learning about life under the snow and the ways animals adapt for the winter. Children of all ages are welcome to join, but this walk is geared towards older preschool/early elementary age children and their guardians. We have a fleet of snowshoes for all s",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080257081-snowshoe-1983135_640-0a0a52e06bd5-300x214.jpg",
-   "cost": "$10 – $20",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 420373,
-    "name": "Snoqualmie Pass Visitor Center (Old Firehouse)",
-    "address": "69802 SR 906, Snoqualmie Pass, WA, 98068",
-    "city": "Snoqualmie Pass"
-   },
-   "region": "Pacific Northwest",
-   "occurrences": [
-    {
-     "start": "2027-01-09 13:00:00",
-     "end": "2027-01-09 15:00:00"
-    }
-   ],
-   "lat": 47.4249806,
-   "lng": -121.4144135,
-   "geoApprox": false
-  },
-  {
-   "id": 10072136,
-   "slug": "parents-night-out-at-sjcc",
-   "title": "Parents Night Out at SJCC",
-   "url": "https://www.parentmap.com/calendar/parents-night-out-at-sjcc/2027-01-09/",
-   "website": "https://sjcc.my.site.com/s/registration?courseSessionId=a18V4000012gl47IAA",
-   "description": "Parents’ Night Out allows you to have a bit of time for yourself – while knowing your kids are having a great time too! Over four hours, kids will be taken through a night filled with swimming, dinner and mind-engaging games! Come socialize and be active in a safe, structured environment.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/10/260512-parents-night-out-generic-HEADER-1200-e1792090417719-300x159.jpg",
-   "cost": "$62 – $69",
-   "free": false,
-   "categories": [
-    "Play + Recreation"
+    "Parent + Caregiver"
    ],
    "ages": [
-    "Toddlers + Preschoolers",
-    "Elementary"
+    "Baby",
+    "Toddlers + Preschoolers"
    ],
    "virtual": false,
    "venue": {
-    "id": 412527,
-    "name": "Stroum Jewish Community Center – Seattle",
-    "address": "2618 NE 80th St, Seattle, WA, 98115-4622",
+    "id": 410959,
+    "name": "Sunshine Music Together – Magnolia Studio",
+    "address": "3139 W Government Way, Seattle, WA, 98199",
     "city": "Seattle"
    },
    "region": "Seattle",
    "occurrences": [
     {
-     "start": "2027-01-09 17:00:00",
-     "end": "2027-01-09 21:00:00"
+     "start": "2027-01-09 10:30:00",
+     "end": "2027-01-09 11:15:00"
     }
    ],
-   "lat": 47.6875195,
-   "lng": -122.2985141,
+   "lat": 47.6606126,
+   "lng": -122.397891,
    "geoApprox": false
   },
   {
-   "id": 422952,
-   "slug": "childrens-bird-outing-birds-connect-seattle-0",
-   "title": "Children’s Neighborhood Bird Outing: Seward Park",
-   "url": "https://www.parentmap.com/calendar/childrens-bird-outing-birds-connect-seattle-0/",
-   "website": "https://birdsconnectsea.org/calendar/",
-   "description": "Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary. Outings occur rain or shine, though will be canceled for dangerous weather conditions. Please leave pets at home. Leader: Erin Connelly (she/her) Meeting Point: 9:30 AM Seward Park Audubon Center, near the bathrooms Bike Parking: bike parking adjacent to the Audubon Center; other transportation info:",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079901769-scaled_1024_0_0-1a6e845afeaf-300x301.jpg",
+   "id": 10087272,
+   "slug": "free-sunshine-music-together-sample-class-age-0-5-6",
+   "title": "Free Sunshine Music Together Sample Class (age 0-5)",
+   "url": "https://www.parentmap.com/calendar/free-sunshine-music-together-sample-class-age-0-5-6/2027-01-09/",
+   "website": "https://www.sunshinemusictogether.com/demos.aspx?mode=G",
+   "description": "Sunshine Music Together, the eight-time Golden Teddy Award Winner for Best Music Program in Seattle, is taking registrations now for their winter session! Try a FREE class before the start of the winter session – reserve your spot at https://www.sunshinemusictogether.com/demos.aspx Music Together is a research-based, internationally recognized early-childhood music development program for children",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/subphoto-263x300.jpeg",
    "cost": "Free",
    "free": true,
    "categories": [
-    "Education + Learning",
-    "Play + Recreation"
+    "Arts + Culture",
+    "Parent + Caregiver"
    ],
-   "ages": [],
+   "ages": [
+    "Baby",
+    "Toddlers + Preschoolers"
+   ],
    "virtual": false,
    "venue": {
-    "id": 412303,
-    "name": "Seward Park",
-    "address": "5900 Lake Washington Blvd S, Seattle, WA, 98118-3008",
+    "id": 411256,
+    "name": "Sunshine Music Together – West Seattle Studio",
+    "address": "9131 California Ave SW Seattle, Seattle, WA, 98136",
     "city": "Seattle"
    },
    "region": "Seattle",
    "occurrences": [
     {
-     "start": "2027-01-10 09:30:00",
-     "end": "2027-01-10 10:30:00"
+     "start": "2027-01-09 10:30:00",
+     "end": "2027-01-09 23:15:00"
     }
    ],
-   "lat": 47.5519457,
-   "lng": -122.2553282,
+   "lat": 47.5217017,
+   "lng": -122.3878878,
    "geoApprox": false
   },
   {
