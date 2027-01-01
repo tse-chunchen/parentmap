@@ -1,80 +1,46 @@
 {
- "generated": "2026-12-31T20:25:49.920Z",
+ "generated": "2027-01-01T20:41:25.907Z",
  "window": {
-  "start": "2026-12-31",
-  "end": "2027-01-30"
+  "start": "2027-01-01",
+  "end": "2027-01-31"
  },
  "events": [
   {
-   "id": 10071682,
-   "slug": "deck-boughs",
-   "title": "Deck the Boughs",
-   "url": "https://www.parentmap.com/calendar/deck-boughs/2026-12-31/",
-   "website": "https://www.evergreenarboretum.com/classesandevents/deck-the-boughs",
-   "description": "Celebrate the season at Evergreen Arboretum & Gardens! From December 1–31, stroll through the gardens, enjoy our Wishing Trees, and discover something new this year: trees decorated by local artists, each bringing a creative touch to the winter landscape. Open throughout December, dawn to dusk. Always free to visit.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189224519-2024_color_storm20-6eb3e527d842-300x200.jpg",
+   "id": 10082384,
+   "slug": "37691",
+   "title": "Washington State Parks Free Day",
+   "url": "https://www.parentmap.com/calendar/37691/2027-01-01/",
+   "website": "https://discoverpass.wa.gov/about-pass/free-ways-visit/free-parking-days",
+   "description": "Mark your calendars! Every year, your state lands agencies are allowed to designate 12 days when a Discover Pass is not required to park on lands managed by State Parks, Washington Department of Natural Resources and Washington Department of Fish & Wildlife. For 2027, those dates and the special days they honor are: 2027 Discover Pass free days: Friday, Jan. 1 – New Year’s Day Monday, Jan. 18 – Ma",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192707745-unnamed---2025-11-18t171507393-34d6b932edf4-300x200.jpg",
    "cost": "Free",
    "free": true,
    "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
+    "Education + Learning"
    ],
    "ages": [],
    "virtual": false,
-   "venue": {
-    "id": 414198,
-    "name": "Evergreen Arboretum & Gardens",
-    "address": "145 Alverson Blvd, Everett, WA, 98201",
-    "city": "Everett"
-   },
-   "region": "North Sound",
+   "venue": null,
+   "region": "Pacific Northwest",
    "occurrences": [
     {
-     "start": "2026-12-31 06:00:00",
-     "end": "2026-12-31 18:00:00"
+     "start": "2027-01-01 07:00:00",
+     "end": "2027-01-01 21:00:00"
+    },
+    {
+     "start": "2027-01-18 07:00:00",
+     "end": "2027-01-18 21:00:00"
     }
    ],
-   "lat": 48.0167413,
-   "lng": -122.2046046,
+   "lat": null,
+   "lng": null,
    "geoApprox": false
   },
   {
-   "id": 10084289,
-   "slug": "yeti-scavenger-hunt",
-   "title": "Yeti Scavenger Hunt",
-   "url": "https://www.parentmap.com/calendar/yeti-scavenger-hunt/2026-12-31/",
-   "website": "https://www.downtownkentwa.com/event/yeti-scavenger-hunt-2/",
-   "description": "To celebrate Small Business Saturday and the holiday season, we’re launching a fun event to show our support for local businesses. Tiny yetis have made their way to historic downtown Kent, and we need your help to track them down. Search for the hidden yetis, complete your passport, and submit it below for a chance to win awesome prizes from local businesses. How to play Starts November 28 thru De",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188965800-screenshot-2025-11-19-163843_0-d0de0322c1bf-e1795196035797-300x240.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 418094,
-    "name": "Downtown Kent, Washington",
-    "address": "207 W Meeker Street, Kent, WA, 98032",
-    "city": "Kent"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 08:00:00",
-     "end": "2026-12-31 17:00:00"
-    }
-   ],
-   "lat": 47.3816748,
-   "lng": -122.2339841,
-   "geoApprox": false
-  },
-  {
-   "id": 10060749,
+   "id": 10091135,
    "slug": "virtual-story-time-uw-botanic-gardens-s2-2",
    "title": "Story Time with Seattle Botanic Gardens",
-   "url": "https://www.parentmap.com/calendar/virtual-story-time-uw-botanic-gardens-s2-2/2026-12-31/",
+   "url": "https://www.parentmap.com/calendar/virtual-story-time-uw-botanic-gardens-s2-2/2027-01-01/",
    "website": "https://depts.washington.edu/hortlib/events/story-time/",
    "description": "With a new theme and three new stories every month, Story Time from the Miller Library is always available on our website. Join us each month for stories and activities that celebrate gardens, plants, and nature! Virtual story time is planned for children ages 3 to 8 and their families. Upcoming themes: December: Evergreens January: Into the Woods February: Feathered Friends March: Sakura April: S",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/06/OneMillionTreestitlecard-300x169.jpg",
@@ -88,10 +54,6 @@
    "venue": null,
    "region": "Virtual",
    "occurrences": [
-    {
-     "start": "2026-12-31 08:00:00",
-     "end": "2026-12-31 19:00:00"
-    },
     {
      "start": "2027-01-01 08:00:00",
      "end": "2027-01-01 19:00:00"
@@ -211,6 +173,10 @@
     {
      "start": "2027-01-30 08:00:00",
      "end": "2027-01-30 19:00:00"
+    },
+    {
+     "start": "2027-01-31 08:00:00",
+     "end": "2027-01-31 19:00:00"
     }
    ],
    "lat": null,
@@ -218,137 +184,13 @@
    "geoApprox": false
   },
   {
-   "id": 10089339,
-   "slug": "arcade-at-north-bellevue-community-center",
-   "title": "Arcade at North Bellevue Community Center",
-   "url": "https://www.parentmap.com/calendar/arcade-at-north-bellevue-community-center/2026-12-31/",
-   "website": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog/index/58a70ff9f62905d72d8d32cc84f159d2?filter=c2VhcmNoPXBhcmxvcg==",
-   "description": "Enjoy our free Arcade all day long! Featuring over 30 games, phone chargers, free Wi-Fi, a vast boardgame collection, vending machines and more. Hours: Monday–Thursday 8:30 AM–8:30 PM; Friday 8:30 AM–5:30 PM; Saturday 8:30 AM–2:30 PM; Sunday closed",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/IMG_0075-2048x1536-1-300x225.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412365,
-    "name": "North Bellevue Community Center",
-    "address": "4063 148th Ave NE, Bellevue, WA, 98007-3118",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 08:30:00",
-     "end": "2026-12-31 20:30:00"
-    },
-    {
-     "start": "2027-01-04 08:30:00",
-     "end": "2027-01-04 20:30:00"
-    },
-    {
-     "start": "2027-01-05 08:30:00",
-     "end": "2027-01-05 20:30:00"
-    },
-    {
-     "start": "2027-01-06 08:30:00",
-     "end": "2027-01-06 20:30:00"
-    },
-    {
-     "start": "2027-01-07 08:30:00",
-     "end": "2027-01-07 20:30:00"
-    },
-    {
-     "start": "2027-01-11 08:30:00",
-     "end": "2027-01-11 20:30:00"
-    },
-    {
-     "start": "2027-01-12 08:30:00",
-     "end": "2027-01-12 20:30:00"
-    },
-    {
-     "start": "2027-01-13 08:30:00",
-     "end": "2027-01-13 20:30:00"
-    },
-    {
-     "start": "2027-01-14 08:30:00",
-     "end": "2027-01-14 20:30:00"
-    },
-    {
-     "start": "2027-01-19 08:30:00",
-     "end": "2027-01-19 20:30:00"
-    },
-    {
-     "start": "2027-01-20 08:30:00",
-     "end": "2027-01-20 20:30:00"
-    },
-    {
-     "start": "2027-01-21 08:30:00",
-     "end": "2027-01-21 20:30:00"
-    },
-    {
-     "start": "2027-01-25 08:30:00",
-     "end": "2027-01-25 20:30:00"
-    },
-    {
-     "start": "2027-01-26 08:30:00",
-     "end": "2027-01-26 20:30:00"
-    },
-    {
-     "start": "2027-01-27 08:30:00",
-     "end": "2027-01-27 20:30:00"
-    },
-    {
-     "start": "2027-01-28 08:30:00",
-     "end": "2027-01-28 20:30:00"
-    }
-   ],
-   "lat": 47.6474719,
-   "lng": -122.1451015,
-   "geoApprox": false
-  },
-  {
-   "id": 10063551,
-   "slug": "55554",
-   "title": "Northgate Tot Drop In Gym",
-   "url": "https://www.parentmap.com/calendar/55554/2026-12-31/",
-   "website": "https://www.seattle.gov/parks/learning-and-childcare/toddler-indoor-play-areas",
-   "description": "Toddler play gyms and rooms are available at various community centers during the fall, winter and spring seasons when weather is not favorable for outdoor play. They’re a dry, warm place to let your child play with toys, mats, and slides. You must register for a Quick Card at the front desk on your first visit. No food or drinks are allowed in the playroom, though tables are available in the hall",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775190800319-screenshot-2023-08-07-161657-323a75c3fdb6-300x198.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 415683,
-    "name": "Northgate Community Center",
-    "address": "10510 5th Ave NE, Seattle, WA, 98125-7202",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 11:30:00"
-    }
-   ],
-   "lat": 47.705461,
-   "lng": -122.3222991,
-   "geoApprox": false
-  },
-  {
-   "id": 10063839,
-   "slug": "salmon-seeson-ebright-creek",
-   "title": "Salmon SEEson at Ebright Creek",
-   "url": "https://www.parentmap.com/calendar/salmon-seeson-ebright-creek/2026-12-31/",
-   "website": "https://experience.arcgis.com/experience/779f2239705a42fba71f198d958da479/page/Home/?data_id=dataSource_2-Salmon_viewing_sites_8034%3A25",
-   "description": "Sightings between early November and late January. Call Dan Lantz at 206-477-4746 before you go to make sure kokanee are visible. Don’t miss this chance to see one of the only six known native populations of kokanee in all of Washington State. Lake Sammamish kokanee or little red salmon are a smaller version of the larger sockeye salmon that have been isolated since the early 1900s. Unlike other s",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188179616-22ebright-28932ea6e90f-300x187.jpg",
+   "id": 418980,
+   "slug": "42127",
+   "title": "First Day Hikes in Washington State Parks",
+   "url": "https://www.parentmap.com/calendar/42127/",
+   "website": "https://parks.wa.gov/find-activity/activity-search/first-day-hikes",
+   "description": "Ring in the New Year with Washington State Parks! First Day Hikes offer an experience for everyone to get outside and enjoy our beautiful state parks. Participate in staff-led and self-guided hikes, snowshoe excursions, trail rides and more at 30+ parks on New Year’s Day. When you are done, don’t forget to pick up your free, collectible Washington State Parks 2027 First Day Hikes button! All hikes",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189676006-1stdayhike-3ef8e7f3bf1e-300x225.jpeg",
    "cost": "Free",
    "free": true,
    "categories": [
@@ -357,95 +199,23 @@
    ],
    "ages": [],
    "virtual": false,
-   "venue": {
-    "id": 425872,
-    "name": "Ebright Creek Park",
-    "address": "1317 212th Ave SE, Sammamish, WA, 98075-7165",
-    "city": "Sammamish"
-   },
-   "region": "Eastside",
+   "venue": null,
+   "region": "Pacific Northwest",
    "occurrences": [
     {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 19:00:00"
+     "start": "2027-01-01 09:00:00",
+     "end": "2027-01-01 16:00:00"
     }
    ],
-   "lat": 47.5975338,
-   "lng": -122.0581215,
+   "lat": null,
+   "lng": null,
    "geoApprox": false
   },
   {
-   "id": 10063697,
-   "slug": "salmon-seeson-longfellow-creek",
-   "title": "Salmon SEEson at Longfellow Creek",
-   "url": "https://www.parentmap.com/calendar/salmon-seeson-longfellow-creek/2026-12-31/",
-   "website": "https://experience.arcgis.com/experience/779f2239705a42fba71f198d958da479/page/Home/?data_id=dataSource_2-Salmon_viewing_sites_8034%3A17",
-   "description": "Watch for coho salmon in October through December and chum in November as they migrate up Longfellow Creek! Start at Dragonfly Garden (corner of 28th Avenue SW and SW Dakota St., Seattle) and walk the trail south along the creek. Look under bridges where fish often hide. For best viewing, visit in the early morning or late afternoon to avoid glare and bring polarized glasses. Check here later in t",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192910124-15longfellowcreek-1753fd5f8524-300x199.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Education + Learning",
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 418449,
-    "name": "Dragonfly Garden and Pavilion",
-    "address": "4111 26th Ave SW, Seattle, WA, 98106",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 18:00:00"
-    }
-   ],
-   "lat": 47.5667333,
-   "lng": -122.3666239,
-   "geoApprox": false
-  },
-  {
-   "id": 10075632,
-   "slug": "ice-lights-sprinker-recreation-center-s10",
-   "title": "Ice Lights at Sprinker Recreation Center",
-   "url": "https://www.parentmap.com/calendar/ice-lights-sprinker-recreation-center-s10/2026-12-31/",
-   "website": "https://www.piercecountywa.gov/6816/ICE-Lights",
-   "description": "Join us for Ice Lights from November 27 to January 2, where an exciting array of activities awaits you! -Giant 20-foot choreographed holiday tree -Daily ice skating sessions -Ice bumper cars -Giant light curtain wrapping around the rink -Snow falling inside the rink -Numerous holiday photo ops -Santa Mail Station Don’t miss out on the festive fun!",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189566461-screenshot-2022-12-05-113628-61d82f8284f4-300x169.png",
-   "cost": "$5.50 – $10",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412474,
-    "name": "Sprinker Recreation Center",
-    "address": "14824 C St S, Tacoma, WA, 98444-4500",
-    "city": "Tacoma"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 14:00:00"
-    }
-   ],
-   "lat": 47.122511,
-   "lng": -122.4386447,
-   "geoApprox": false
-  },
-  {
-   "id": 10025651,
+   "id": 10025652,
    "slug": "ai-weiwei-circle-animalszodiac-heads",
    "title": "Ai Weiwei: Circle of Animals/Zodiac Heads",
-   "url": "https://www.parentmap.com/calendar/ai-weiwei-circle-animalszodiac-heads/2026-12-31/",
+   "url": "https://www.parentmap.com/calendar/ai-weiwei-circle-animalszodiac-heads/2027-01-01/",
    "website": "https://seattleartmuseum.org/whats-on/exhibitions/ai-weiwei-circle-of-animals-zodiac-heads",
    "description": "Get up close with Ai Weiwei’s Circle of Animals/Zodiac Heads (2010) at the Olympic Sculpture Park, where you can walk among these monumental sculptures. Consisting of 12 zodiac head sculptures arranged in an arcing semicircle, each animal in Circle of Animals/Zodiac Heads stands over ten feet tall and weighs over 1500 pounds. The sculptures are installed in order of the traditional Chinese zodiac ",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/05/1778645739075-1cb0ee1bc374434896519f1d51b53093-08879d3cc6fc-300x200.jpg",
@@ -465,10 +235,6 @@
    },
    "region": "Seattle",
    "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 19:00:00"
-    },
     {
      "start": "2027-01-01 09:00:00",
      "end": "2027-01-01 19:00:00"
@@ -588,6 +354,10 @@
     {
      "start": "2027-01-30 09:00:00",
      "end": "2027-01-30 19:00:00"
+    },
+    {
+     "start": "2027-01-31 09:00:00",
+     "end": "2027-01-31 19:00:00"
     }
    ],
    "lat": 47.61627,
@@ -595,75 +365,10 @@
    "geoApprox": false
   },
   {
-   "id": 10086341,
-   "slug": "storywalk-lake-wilderness-arboretum-2",
-   "title": "StoryWalk at Lake Wilderness Arboretum",
-   "url": "https://www.parentmap.com/calendar/storywalk-lake-wilderness-arboretum-2/2026-12-31/",
-   "website": "https://www.lakewildernessarboretum.org/natural-areas/storywalk/",
-   "description": "The Lake Wilderness Arboretum and Maple Valley Library have partnered together to bring a StoryWalk to Maple Valley. StoryWalk is an innovative approach to encouraging people of all ages to get out and walk while enjoying wonderful children’s books. With her wealth of experience, Sharon Chastain, the children’s librarian at the Maple Valley Library, selects the best children’s books for this story",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/08/unnamed-38-300x225.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Education + Learning",
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 416612,
-    "name": "Lake Wilderness Arboretum",
-    "address": "22520 SE 248th St, Maple Valley, WA, 98038-6008",
-    "city": "Maple Valley"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 17:00:00"
-    }
-   ],
-   "lat": 47.3803784,
-   "lng": -122.0401885,
-   "geoApprox": false
-  },
-  {
-   "id": 10086650,
-   "slug": "gingerbread-village-2",
-   "title": "Gingerbread Village",
-   "url": "https://www.parentmap.com/calendar/gingerbread-village-2/2026-12-31/",
-   "website": "https://www.breakthrought1d.org/greaternorthwest/2026/08/27/sheraton-grand-seattle-gingerbread-village/",
-   "description": "We are thrilled to share that the 32nd Annual Sheraton Grand Seattle Gingerbread Village is back again later this year! Gingerbread Village is a cherished tradition benefitting Breakthrough T1D and type 1 diabetes (T1D) research. The process begins months in advance. Architects submit detailed schematics before the Sheraton chefs bake the gingerbread foundation for these 6-foot-tall masterpieces. ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775186609614-gingerbread-village-2024-london-england-2-cc-sheraton-grand-seattle-4b23e506cc34-300x169.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 416584,
-    "name": "Sheraton Grand Seattle",
-    "address": "1400 6th Ave, Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 21:00:00"
-    }
-   ],
-   "lat": 47.611069,
-   "lng": -122.334003,
-   "geoApprox": false
-  },
-  {
-   "id": 10075965,
+   "id": 10075966,
    "slug": "gnome-for-the-holidays",
    "title": "Gnome for the Holidays",
-   "url": "https://www.parentmap.com/calendar/gnome-for-the-holidays/2026-12-31/",
+   "url": "https://www.parentmap.com/calendar/gnome-for-the-holidays/2027-01-01/",
    "website": "https://downtownseattle.org/event/gnome-for-the-holidays/",
    "description": "Experience holiday fun that’s larger than life as giant whimsical gnomes take over downtown Seattle! Gnome for the Holidays features colorful gnomes popped up throughout downtown parks and public spaces, each one 25 feet tall with their own unique personality. Meet them all from Dec. 4- Jan. 3. Image sourced from event website.",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/10/events-gnome-300x225.jpg",
@@ -677,10 +382,6 @@
    "venue": null,
    "region": "Pacific Northwest",
    "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 17:00:00"
-    },
     {
      "start": "2027-01-01 09:00:00",
      "end": "2027-01-01 17:00:00"
@@ -699,10 +400,10 @@
    "geoApprox": false
   },
   {
-   "id": 10085071,
+   "id": 10085072,
    "slug": "holiday-train-window-display",
    "title": "Holiday Train Window Display",
-   "url": "https://www.parentmap.com/calendar/holiday-train-window-display/2026-12-31/",
+   "url": "https://www.parentmap.com/calendar/holiday-train-window-display/2027-01-01/",
    "website": "https://downtownseattle.org/event/holiday-train-window-display/",
    "description": "Relive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle. DSA is delighted to be presenting a newly designed window display featuring a model train and some Seattle-themed surprises at Pacific Place. Stop by the corner of 6th and Pine, and check it out this season! The train will be viewable 24 hours a day beginning Nov. 27. Train display was built by Se",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/events-train-window-1-300x225.jpg",
@@ -722,10 +423,6 @@
    "region": "Seattle",
    "occurrences": [
     {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 17:00:00"
-    },
-    {
      "start": "2027-01-01 09:00:00",
      "end": "2027-01-01 17:00:00"
     },
@@ -743,162 +440,42 @@
    "geoApprox": false
   },
   {
-   "id": 10089774,
-   "slug": "murder-mystery-scavenger-hunt-4",
-   "title": "Murder Mystery Scavenger Hunt",
-   "url": "https://www.parentmap.com/calendar/murder-mystery-scavenger-hunt-4/2026-12-31/",
-   "website": "https://im-puzzled.com/products/chester-montes-murder-mystery-seattle",
-   "description": "Explore Seattle like never before. Chester Monte, the favorite to become Seattle’s next mayor, has been found dead hours before a live TV debate, and nobody saw a thing. Follow the clues past Seattle’s best landmarks, gather evidence, find potential murder weapons and question the six suspects to work out who the killer is. Get your team together and set off around Seattle, solving puzzles and unc",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/visit-listing-300x188.jpg",
-   "cost": "$28 – $38",
-   "free": false,
+   "id": 10068339,
+   "slug": "gingerbread-village-s2-2",
+   "title": "Gingerbread Village",
+   "url": "https://www.parentmap.com/calendar/gingerbread-village-s2-2/2027-01-01/",
+   "website": "https://www.breakthrought1d.org/greaternorthwest/2026/08/27/sheraton-grand-seattle-gingerbread-village/",
+   "description": "We are thrilled to share that the 32nd Annual Sheraton Grand Seattle Gingerbread Village is back again later this year! Gingerbread Village is a cherished tradition benefitting Breakthrough T1D and type 1 diabetes (T1D) research. The process begins months in advance. Architects submit detailed schematics before the Sheraton chefs bake the gingerbread foundation for these 6-foot-tall masterpieces. ",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775186609614-gingerbread-village-2024-london-england-2-cc-sheraton-grand-seattle-4b23e506cc34-300x169.jpg",
+   "cost": "Free",
+   "free": true,
    "categories": [
-    "Play + Recreation",
-    "Parent + Caregiver"
-   ],
-   "ages": [
-    "Toddlers + Preschoolers",
-    "Elementary",
-    "Tweens + Teens",
-    "Adults"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 412852,
-    "name": "Westlake Park",
-    "address": "401 Pine Street, Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:00:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-04 09:00:00",
-     "end": "2027-01-04 21:00:00"
-    },
-    {
-     "start": "2027-01-05 09:00:00",
-     "end": "2027-01-05 21:00:00"
-    },
-    {
-     "start": "2027-01-07 09:00:00",
-     "end": "2027-01-07 21:00:00"
-    },
-    {
-     "start": "2027-01-11 09:00:00",
-     "end": "2027-01-11 21:00:00"
-    },
-    {
-     "start": "2027-01-12 09:00:00",
-     "end": "2027-01-12 21:00:00"
-    },
-    {
-     "start": "2027-01-14 09:00:00",
-     "end": "2027-01-14 21:00:00"
-    },
-    {
-     "start": "2027-01-18 09:00:00",
-     "end": "2027-01-18 21:00:00"
-    },
-    {
-     "start": "2027-01-19 09:00:00",
-     "end": "2027-01-19 21:00:00"
-    },
-    {
-     "start": "2027-01-21 09:00:00",
-     "end": "2027-01-21 21:00:00"
-    },
-    {
-     "start": "2027-01-25 09:00:00",
-     "end": "2027-01-25 21:00:00"
-    },
-    {
-     "start": "2027-01-26 09:00:00",
-     "end": "2027-01-26 21:00:00"
-    },
-    {
-     "start": "2027-01-28 09:00:00",
-     "end": "2027-01-28 21:00:00"
-    }
-   ],
-   "lat": 47.6109,
-   "lng": -122.3369,
-   "geoApprox": false
-  },
-  {
-   "id": 428905,
-   "slug": "new-years-eve-countdown-kidsquest-0",
-   "title": "New Year’s Eve Countdown at KidsQuest",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-countdown-kidsquest-0/",
-   "website": "https://www.kidsquestmuseum.org/programs/special_events_for_all_ages/",
-   "description": "Join us for an all-day celebration as we ring in the new year at KidsQuest! With activities happening every hour, delight and joy never ends. Ring in the New Year at 10am, 12pm, 2pm and 4pm!",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775186637819-screenshot-2023-11-28-141238-f5bd7c8ed1e5-300x196.png",
-   "cost": "$18",
-   "free": false,
-   "categories": [
-    "Education + Learning",
-    "Play + Recreation",
     "Seasonal + Holiday"
    ],
    "ages": [],
    "virtual": false,
    "venue": {
-    "id": 411510,
-    "name": "KidsQuest Children’s Museum",
-    "address": "1116 108th Ave NE, Bellevue, WA, 98004",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 09:30:00",
-     "end": "2026-12-31 17:00:00"
-    }
-   ],
-   "lat": 47.6208665,
-   "lng": -122.1959043,
-   "geoApprox": false
-  },
-  {
-   "id": 10070140,
-   "slug": "toddler-gym-playtime-queen-anne-cc-0-s2",
-   "title": "Toddler Gym Playtime at Queen Anne CC",
-   "url": "https://www.parentmap.com/calendar/toddler-gym-playtime-queen-anne-cc-0-s2/2026-12-31/",
-   "website": "https://www.seattle.gov/parks/find/toddler-indoor-play-areas",
-   "description": "A FREE drop-in program! Looking for a dry, warm place to let your child play inside? Our tot gyms are full of toys, mats, and slides. Must register for a Quick Card at the front desk on your first visit. No food or drinks allowed in the playroom. We do have tables and chairs in the hallway for serving snacks and drinks. Parent supervision is required at ALL times.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1773115298692-screen-shot-2017-08-17-at-11037-pm-cdba0d5222c5-300x121.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 413446,
-    "name": "Queen Anne Community Center",
-    "address": "1901 1st Ave W, Seattle, WA, 98119-2601",
+    "id": 416584,
+    "name": "Sheraton Grand Seattle",
+    "address": "1400 6th Ave, Seattle, WA, 98101",
     "city": "Seattle"
    },
    "region": "Seattle",
    "occurrences": [
     {
-     "start": "2026-12-31 09:30:00",
-     "end": "2026-12-31 12:30:00"
+     "start": "2027-01-01 09:00:00",
+     "end": "2027-01-01 23:00:00"
     }
    ],
-   "lat": 47.6362648,
-   "lng": -122.3589173,
+   "lat": 47.611069,
+   "lng": -122.334003,
    "geoApprox": false
   },
   {
-   "id": 10072021,
+   "id": 10072022,
    "slug": "bubble-planet-experience",
    "title": "Bubble Planet Experience",
-   "url": "https://www.parentmap.com/calendar/bubble-planet-experience/2026-12-31/",
+   "url": "https://www.parentmap.com/calendar/bubble-planet-experience/2027-01-01/",
    "website": "https://feverup.com/m/312867",
    "description": "Bubble Planet is an immersive experience in which you’ll surround yourself with bubbles like never before! Step into a planet beyond your imagination with VR technology, themed rooms and fantastical landscapes. Jump from one immersive space to the next and explore them all with your five senses! Highlights Enter a surreal and colorful world of bubbles Discover all kinds of bubbles, interact with t",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775146692234-unnamed_115-534b11d7df76-300x200.jpg",
@@ -917,10 +494,6 @@
    },
    "region": "Eastside",
    "occurrences": [
-    {
-     "start": "2026-12-31 09:30:00",
-     "end": "2026-12-31 20:00:00"
-    },
     {
      "start": "2027-01-01 09:30:00",
      "end": "2027-01-01 20:00:00"
@@ -987,10 +560,10 @@
    "geoApprox": false
   },
   {
-   "id": 10079128,
+   "id": 10079129,
    "slug": "42135",
    "title": "Skagit Eagle Viewing and Guided Walks",
-   "url": "https://www.parentmap.com/calendar/42135/2026-12-31/",
+   "url": "https://www.parentmap.com/calendar/42135/2027-01-01/",
    "website": "https://skagiteagle.org/",
    "description": "This season we will open on weekends beginning Saturday, December 26th and closing on Sunday, January 31st 2027. We have special guests throughout the season that will lead walks as well as some presentations inside the Interpretive center. The Skagit River Bald Eagle Interpretive Center Programming is now available for this season: Skagit River Bald Eagle Interpretive Center Every Saturday and Su",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080194466-42135-7c1e719e6848-300x217.jpg",
@@ -1010,10 +583,6 @@
    },
    "region": "Pacific Northwest",
    "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 16:00:00"
-    },
     {
      "start": "2027-01-01 10:00:00",
      "end": "2027-01-01 16:00:00"
@@ -1057,2357 +626,14 @@
     {
      "start": "2027-01-30 10:00:00",
      "end": "2027-01-30 16:00:00"
+    },
+    {
+     "start": "2027-01-31 10:00:00",
+     "end": "2027-01-31 16:00:00"
     }
    ],
    "lat": 48.4848484,
    "lng": -121.5962535,
-   "geoApprox": false
-  },
-  {
-   "id": 10069474,
-   "slug": "28004",
-   "title": "Winterfest Train & Village Display",
-   "url": "https://www.parentmap.com/calendar/28004/2026-12-31/",
-   "website": "https://seattlecenter.com/events/featured-events/winterfest",
-   "description": "Delight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall. This annual tradition has been on display for 50 years! The public is invited to take a turn operating the train, or interact by participating in our Scavenger Hunt. Pick up your entry sheet at the Train Station, and see how many clues you can spot. The train operat",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1774037988334-winterfest-seattle-center-holiday-train--village-source-website-063566f954bd-300x162.jpg",
-   "cost": "Free; donations appreciated",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411040,
-    "name": "Seattle Center Armory",
-    "address": "305 Harrison Street, Seattle, WA, 98109",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 18:00:00"
-    }
-   ],
-   "lat": 47.621462,
-   "lng": -122.3509886,
-   "geoApprox": false
-  },
-  {
-   "id": 10070357,
-   "slug": "indoor-toddler-gym-miller-cc",
-   "title": "Indoor Toddler Gym at Miller CC",
-   "url": "https://www.parentmap.com/calendar/indoor-toddler-gym-miller-cc/2026-12-31/",
-   "website": "http://www.seattle.gov/parks/find/toddler-indoor-play-areas",
-   "description": "Looking for a dry, warm place to let your child play inside? Our playroom is full of toys, mats, and slides. Parent supervision is required at ALL times. Must register for a Quick Card at the front desk on your first visit. No food or drinks allowed in the playroom. We do have tables and chairs in the hallway for serving snacks and drinks. Image sourced from event website.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188828125-screenshot-2023-04-02-170648_0-b8b29742b406-300x197.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410927,
-    "name": "Miller Community Center",
-    "address": "330 19th Ave E, Seattle, WA, 98112-5300",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 13:00:00"
-    }
-   ],
-   "lat": 47.621854,
-   "lng": -122.3069193,
-   "geoApprox": false
-  },
-  {
-   "id": 10066547,
-   "slug": "29th-annual-model-train-festival",
-   "title": "Annual Model Train Festival",
-   "url": "https://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-31/",
-   "website": "https://www.washingtonhistory.org/event/mtf-event-30/",
-   "description": "Celebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum! Join us for a beloved Tacoma holiday tradition that brings history and imagination to life for all ages. Explore intricate model train layouts, enjoy hands-on family activities, watch train films in the auditorium, and capture memories at festive photo stations. Whether you’re a lifelong rai",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192837811-150-dpi-3-inch-blond-girl-with-model-train-99b1a422f924-300x200.jpg",
-   "cost": "$5 – $11",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Play + Recreation",
-    "Festivals + Community"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410856,
-    "name": "Washington State History Museum",
-    "address": "1911 Pacific Ave, Tacoma, WA, 98402-3109",
-    "city": "Tacoma"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 17:00:00"
-    },
-    {
-     "start": "2027-01-01 10:00:00",
-     "end": "2027-01-01 17:00:00"
-    }
-   ],
-   "lat": 47.2447212,
-   "lng": -122.4360881,
-   "geoApprox": false
-  },
-  {
-   "id": 10075542,
-   "slug": "bellevue-downtown-ice-rink-0-s9",
-   "title": "Bellevue Downtown Ice Rink",
-   "url": "https://www.parentmap.com/calendar/bellevue-downtown-ice-rink-0-s9/2026-12-31/",
-   "website": "https://www.bellevueicerink.com/",
-   "description": "Seasonal ice skating returns to Bellevue Downtown Park at the Bellevue Downtown Ice Rink presented by Symetra! Enjoy festive themed skate days, holiday fun, and memorable moments on the ice for all ages. 29-year Bellevue holiday tradition The Bellevue Downtown Ice Rink presented by Symetra is the region’s largest seasonal ice skating experience, with more than 9,000 square feet of real ice.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775190562768-master-banner-rink-image_no_logo-0d7ea56c3dd1-300x169.png",
-   "cost": "$12 – $24",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411331,
-    "name": "Bellevue Downtown Park",
-    "address": "10201 NE 4th St, Bellevue, WA, 98004",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 23:00:00"
-    },
-    {
-     "start": "2027-01-01 10:00:00",
-     "end": "2027-01-01 23:00:00"
-    }
-   ],
-   "lat": 47.6119407,
-   "lng": -122.2043878,
-   "geoApprox": false
-  },
-  {
-   "id": 10086720,
-   "slug": "gig-harbor-gnome-hunt",
-   "title": "Gig Harbor Gnome Hunt",
-   "url": "https://www.parentmap.com/calendar/gig-harbor-gnome-hunt/2026-12-31/",
-   "website": "https://www.ghdwa.org/gnome-hunt",
-   "description": "There’s ‘Gnome Place Like Home’ when you live in Gig Harbor! Grab your family or some friends and enjoy a fun-filled Gnome hunt in the Gig Harbor waterfront business district from Dec 1-31st! Find at least 15 Gnomes and be entered to win a 2027 Chalk the Harbor Calendar! For details on how you can partake in this FREE event, keep scrolling! HOW IT WORKS Download your ‘Gnome Place Like Home Scaveng",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1773118680038-screenshot-2023-11-01-133021-293923025898-300x173.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": null,
-   "region": "Pacific Northwest",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 18:00:00"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "geoApprox": false
-  },
-  {
-   "id": 412288,
-   "slug": "noon-years-eve-colorful-countdown",
-   "title": "Noon Year’s Eve: Ball Bash",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-colorful-countdown/",
-   "website": "https://seattlechildrensmuseum.org/noon-years-eve/",
-   "description": "Who says you have to stay up until midnight to celebrate the New Year? Bring your kiddos to our Noon Year’s Eve: Ball Bash and ring in 2027 with a celebration made just for them! Get ready for THREE spectacular ball drops at 11 a.m., 12 p.m., and 1 p.m., featuring 10,000 colorful balls cascading from the ceiling! Pick your favorite countdown time and get ready to celebrate as you and your kiddos d",
-   "image": "https://www.parentmap.com/wp-content/uploads/2023/11/Screenshot-2026-12-02-110951-300x245.png",
-   "cost": "$20 – $22",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412289,
-    "name": "Seattle Children’s Museum",
-    "address": "305 Harrison St, Seattle, WA, 98109-4623",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 15:00:00"
-    }
-   ],
-   "lat": 47.621462,
-   "lng": -122.3509886,
-   "geoApprox": false
-  },
-  {
-   "id": 426967,
-   "slug": "fossil-finders-its-about-time-new-years-party",
-   "title": "Fossil Finders: It’s About Time — New Year’s Party",
-   "url": "https://www.parentmap.com/calendar/fossil-finders-its-about-time-new-years-party/",
-   "website": "https://www.burkemuseum.org/calendar/fossil-finders-its-about-time-noon-years-eve-party",
-   "description": "Enjoy fossilized fun at five drop-in stations designed for learners of all ages. Hold fossils and casts at the touch table, make scientific discoveries in the dig pit, create a craft to take home, and collect a new stamp each month in your Fossil Finders Passport. Celebrate New Year’s Eve at the Burke Museum! Join our “Noon Year’s Eve” countdown — complete with balloon drop and dance party! (Begin",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185390319-fossil-finders-gallery-1100x555_0-3b165ea32950-300x151.jpg",
-   "cost": "$3 – $24",
-   "free": false,
-   "categories": [
-    "Education + Learning",
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410854,
-    "name": "Burke Museum",
-    "address": "4303 Memorial Way NE, Seattle, WA, 98195",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 13:00:00"
-    }
-   ],
-   "lat": 47.6605211,
-   "lng": -122.3115605,
-   "geoApprox": false
-  },
-  {
-   "id": 418294,
-   "slug": "noon-years-eve-party-0",
-   "title": "Noon Year’s Eve Party",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-party-0/",
-   "website": "https://www.piercecountywa.gov/8874/Noon-Years-Eve",
-   "description": "Join us for a fun-filled morning as we countdown the New Year! Drop off you kids in grades K-6 for an exciting event packed with activities just for them: Music and Dancing: Kds will groove to upbeat tunes and dance their hears out. Themed Games and Crafts Photo Fun: Capture the moment with fun photo ops. Yummy Treats: Sip on refreshing punch and nibble on light snacks. Countdown & Balloon Drop: A",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188896699-new-year-9205602_640-7a1f7d8f8c32-300x200.png",
-   "cost": "$2 – $25",
-   "free": false,
-   "categories": [
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411691,
-    "name": "Frontier Park",
-    "address": "21714 Meridian E., Graham, WA, 98338",
-    "city": "Graham"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 13:00:00"
-    }
-   ],
-   "lat": 47.0591326,
-   "lng": -122.2948726,
-   "geoApprox": false
-  },
-  {
-   "id": 10060158,
-   "slug": "exquisite-creatures-exhibit",
-   "title": "‘Exquisite Creatures’ Exhibit",
-   "url": "https://www.parentmap.com/calendar/exquisite-creatures-exhibit/2026-12-31/",
-   "website": "https://widgets.bokun.io/online-sales/b036b8a2-1b85-4b00-b85c-4c075b2da68e/experience/1070505",
-   "description": "“Exquisite Creatures” is an immersive journey that challenges your perception of the natural world. Far from a typical museum display, this exhibit presents thousands of real specimens — from brilliantly colored insects and exotic fish to striking minerals and delicate plants — as works of art. Step into a world where art, nature and science converge. “Exquisite Creatures” is a stunning exhibition",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192841068-screenshot-2026-01-06-141029-54573a414224-300x189.jpg",
-   "cost": "$28 – $34",
-   "free": false,
-   "categories": [
-    "Arts + Culture"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 423628,
-    "name": "Exquisite Creatures Exhibit",
-    "address": "Alaskan Way 900, Seattle, WA, 98104",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 17:00:00"
-    },
-    {
-     "start": "2027-01-02 10:00:00",
-     "end": "2027-01-02 17:00:00"
-    },
-    {
-     "start": "2027-01-04 10:00:00",
-     "end": "2027-01-04 17:00:00"
-    },
-    {
-     "start": "2027-01-05 10:00:00",
-     "end": "2027-01-05 17:00:00"
-    },
-    {
-     "start": "2027-01-07 10:00:00",
-     "end": "2027-01-07 17:00:00"
-    },
-    {
-     "start": "2027-01-09 10:00:00",
-     "end": "2027-01-09 17:00:00"
-    },
-    {
-     "start": "2027-01-11 10:00:00",
-     "end": "2027-01-11 17:00:00"
-    },
-    {
-     "start": "2027-01-12 10:00:00",
-     "end": "2027-01-12 17:00:00"
-    },
-    {
-     "start": "2027-01-14 10:00:00",
-     "end": "2027-01-14 17:00:00"
-    },
-    {
-     "start": "2027-01-16 10:00:00",
-     "end": "2027-01-16 17:00:00"
-    },
-    {
-     "start": "2027-01-18 10:00:00",
-     "end": "2027-01-18 17:00:00"
-    },
-    {
-     "start": "2027-01-19 10:00:00",
-     "end": "2027-01-19 17:00:00"
-    },
-    {
-     "start": "2027-01-21 10:00:00",
-     "end": "2027-01-21 17:00:00"
-    },
-    {
-     "start": "2027-01-23 10:00:00",
-     "end": "2027-01-23 17:00:00"
-    },
-    {
-     "start": "2027-01-25 10:00:00",
-     "end": "2027-01-25 17:00:00"
-    },
-    {
-     "start": "2027-01-26 10:00:00",
-     "end": "2027-01-26 17:00:00"
-    },
-    {
-     "start": "2027-01-28 10:00:00",
-     "end": "2027-01-28 17:00:00"
-    },
-    {
-     "start": "2027-01-30 10:00:00",
-     "end": "2027-01-30 17:00:00"
-    }
-   ],
-   "lat": 47.6035927,
-   "lng": -122.3381152,
-   "geoApprox": false
-  },
-  {
-   "id": 10000679,
-   "slug": "purposeful-play-walkers-0",
-   "title": "Purposeful Play: Walkers",
-   "url": "https://www.parentmap.com/calendar/purposeful-play-walkers-0/2026-12-31/",
-   "website": "https://www.theheybrook.com/class-descriptions/walkers",
-   "description": "Purposeful Play: Walkers A structured weekly class for toddlers who are walking, climbing, and testing every boundary they can find — created in partnership with a play therapist, pediatric physical therapist, and parent support specialists. The toddler years are extraordinary and exhausting in equal measure. Your child is becoming a person — fast. Every session channels that energy intentionally,",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/05/1778683398037-hb_purposeful-play_5-05ec59c43786-300x451.jpg",
-   "cost": "$35",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Inclusive + Sensory Friendly"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411173,
-    "name": "The Heybrook Eastside",
-    "address": "10415 NE 37th Circle, Kirkland, WA, 98033",
-    "city": "Kirkland"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 11:00:00"
-    }
-   ],
-   "lat": 47.6443324,
-   "lng": -122.2011895,
-   "geoApprox": false
-  },
-  {
-   "id": 10078237,
-   "slug": "oly-on-ice-seasonal-ice-skating-rink-2",
-   "title": "Oly on Ice Seasonal Ice Skating Rink",
-   "url": "https://www.parentmap.com/calendar/oly-on-ice-seasonal-ice-skating-rink-2/2026-12-31/",
-   "website": "http://www.olyonice.com",
-   "description": "Oly on Ice is returning to downtown Olympia for the 2026–27 season, November 20, 2026–January 18, 2027! We’re getting ready to welcome skaters back to Isthmus Park for another winter of skating, gathering and fun. Whether you’re a seasoned skater or stepping onto the ice for the first time, we can’t wait to see you at the rink. Oly on Ice is the region’s only pop-up outdoor rink, returning to Isth",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188616276-ooi-header-2_1-2446556cf476-300x136.jpg",
-   "cost": "$6 – $18",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 422836,
-    "name": "Isthmus Park",
-    "address": "529 4th Ave W, Olympia, WA, 98501",
-    "city": "Olympia"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 18:00:00"
-    }
-   ],
-   "lat": 47.0443138,
-   "lng": -122.9082063,
-   "geoApprox": false
-  },
-  {
-   "id": 474017,
-   "slug": "noon-years-eve-party-at-hocm",
-   "title": "Noon Year’s Eve Party at HOCM",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-party-at-hocm/",
-   "website": "https://www.hocm.org/events-programs/annual-events/noon-years-eve-party-2026/",
-   "description": "Ring in the new year early at our Noon Year’s Party on December 31st! Celebrate with a family countdown, a Times Square-style ball drop, a bubble dance party, exciting Dr. Science demos, and more. Make magical memories and welcome the new year with the whole family! -Purchase, design, and print a t-shirt, tote bag, apron, or baby onesie for $15+tax -Snap a family photo at the photobooth to ring in",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/13-4-1200x720-1-300x180.jpg",
-   "cost": "$19.95",
-   "free": false,
-   "categories": [],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410943,
-    "name": "Hands On Children’s Museum",
-    "address": "414 Jefferson St NE, Olympia, WA, 98501-1124",
-    "city": "Olympia"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 16:00:00"
-    }
-   ],
-   "lat": 47.0480125,
-   "lng": -122.8966558,
-   "geoApprox": false
-  },
-  {
-   "id": 10082368,
-   "slug": "a-very-merry-tropical-holiday-display",
-   "title": "A Very Merry Tropical Holiday Display",
-   "url": "https://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-31/",
-   "website": "https://www.parkstacoma.gov/event/winter-flower-show/",
-   "description": "December 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical foliage and whimsical touches throughout our historical conservatory. The conservatory highlights the beauty of the seasons with four distinctive displays each year. As we plan each show, we think of a theme that reminds us to breathe in magical",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Winter_Flower_Show_1920x1080-Copy-300x169.jpg",
-   "cost": "$3",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Seasonal + Holiday"
-   ],
-   "ages": [
-    "Toddlers + Preschoolers",
-    "Elementary",
-    "Tweens + Teens",
-    "Adults"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 416919,
-    "name": "W.W. Seymour Botanical Conservatory",
-    "address": "316 S G St, Tacoma, WA, 98405-4733",
-    "city": "Tacoma"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:00:00",
-     "end": "2026-12-31 15:00:00"
-    },
-    {
-     "start": "2027-01-02 10:00:00",
-     "end": "2027-01-02 15:00:00"
-    },
-    {
-     "start": "2027-01-03 10:00:00",
-     "end": "2027-01-03 15:00:00"
-    }
-   ],
-   "lat": 47.2602929,
-   "lng": -122.448237,
-   "geoApprox": false
-  },
-  {
-   "id": 478188,
-   "slug": "noon-years-eve-party-at-marysville-library",
-   "title": "Noon Year’s Eve Party at Marysville Library",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-party-at-marysville-library/",
-   "website": "https://sno-isle.bibliocommons.com/v2/events/6ab8110e86d845003118fd0a",
-   "description": "Can’t make it to midnight? Create party hats and sparkling crafts, and enjoy the party atmosphere at this kid-centered celebration for ringing in the New Year. For children aged 4 through 12 with an accompanying adult. Drop in any time during this 90-minute session.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/clock-with-bright-spangles-table-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 420779,
-    "name": "Marysville Library",
-    "address": "6120 Grove St, Marysville, WA, 98270",
-    "city": "Marysville"
-   },
-   "region": "North Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 10:30:00",
-     "end": "2026-12-31 12:00:00"
-    }
-   ],
-   "lat": 48.0635562,
-   "lng": -122.1477857,
-   "geoApprox": false
-  },
-  {
-   "id": 425980,
-   "slug": "noon-years-eve-balloon-drop",
-   "title": "Noon Year’s Eve Balloon Drop",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-balloon-drop/",
-   "website": "https://www.mygym.com/bellevue/articles/20946",
-   "description": "Ring in the New Year (Early!) at Our EPIC ‘Noon’ Year’s Eve Balloon Drop! Why wait until midnight? Join us for the most thrilling family New Year’s countdown! Forget the early bedtime drama—this party is all about maximum fun before the sun goes down! Get ready to GO WILD with an EPIC Dance Party and non-stop activities, including: High-Energy Games & Dancing: Keep the party pumping! Amazing Gymna",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185828830-new-years-ff708f7c2391-300x188.jpg",
-   "cost": "$30 – $35",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 425981,
-    "name": "My Gym Bellevue",
-    "address": "13800 NE Bel Red Rd Ste 3, Bellevue, WA, 98005-4521",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 12:15:00"
-    }
-   ],
-   "lat": 47.6144219,
-   "lng": -122.192337,
-   "geoApprox": true
-  },
-  {
-   "id": 413120,
-   "slug": "new-years-eve-crafternoon-renton-library",
-   "title": "Noon Year’s Eve at the Renton Library",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-crafternoon-renton-library/",
-   "website": "https://kcls.bibliocommons.com/v2/events/6ab2d4a9ab7a8e0037c3a355",
-   "description": "Join us for a fun countdown to “noon” at the Renton Library as we get ready for the New Year! Decorate a craft or two as we celebrate together. Say farewell to 2026 and hello to 2027!",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775190810276-crafty_31-4c1e2947ac5e-300x199.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411397,
-    "name": "Renton Library",
-    "address": "100 Mill Ave S, Renton, WA, 98057-2126",
-    "city": "Renton"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 12:30:00"
-    }
-   ],
-   "lat": 47.4818576,
-   "lng": -122.2020695,
-   "geoApprox": false
-  },
-  {
-   "id": 10066105,
-   "slug": "sct-presents-chicka-chicka-boom-boom-the-holiday-show-3",
-   "title": "SCT Presents ‘Chicka Chicka Boom Boom: The Holiday Show’",
-   "url": "https://www.parentmap.com/calendar/sct-presents-chicka-chicka-boom-boom-the-holiday-show-3/2026-12-31/",
-   "website": "https://www.sct.org/tickets-shows/2026-2027-productions/",
-   "description": "Chicka Chicka Boom Boom is back at Seattle Children’s Theatre, and this time wrapped in tinsel! Chicka Chicka Boom Boom: The Holiday Show puts a holiday spin on our wildly popular production as the alphabet scrambles to decorate a giant Christmas tree. They string lights, hang ornaments, and sing, dance, and tumble into holiday hijinks. With lively songs, clownish comedy, and plenty of audience pa",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/Screenshot-2026-09-22-104957-285x300.png",
-   "cost": "$20",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411097,
-    "name": "Seattle Children’s Theatre – Charlotte Martin Theatre",
-    "address": "201 Thomas St, Seattle, WA, 98109-4555",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 12:00:00"
-    }
-   ],
-   "lat": 47.6204553,
-   "lng": -122.3522573,
-   "geoApprox": false
-  },
-  {
-   "id": 468384,
-   "slug": "westlake-park-holiday-carousel-3",
-   "title": "Westlake Park Holiday Carousel",
-   "url": "https://www.parentmap.com/calendar/westlake-park-holiday-carousel-3/",
-   "website": "https://downtownseattle.org/event/westlake-park-carousel/",
-   "description": "After a six-year hiatus, this beloved family tradition is back! Come take a ride on our holiday carousel, presented by Nordstrom, open Nov. 27-Jan. 3. Regular hours will be 11 a.m.-8 p.m. The carousel will close at 3 p.m. on Christmas Eve and New Year’s Eve, and will be closed on Christmas Day. Take a spin for a suggested donation of $4 per ride, which will go right back towards supporting our dow",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/10/events-holiday-carousel-2026-300x200.jpg",
-   "cost": "$4",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412852,
-    "name": "Westlake Park",
-    "address": "401 Pine Street, Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 15:00:00"
-    }
-   ],
-   "lat": 47.6109,
-   "lng": -122.3369,
-   "geoApprox": false
-  },
-  {
-   "id": 477741,
-   "slug": "noon-years-eve-celebration-at-the-newcastle-library",
-   "title": "Noon Year’s Eve Celebration at the Newcastle Library",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-celebration-at-the-newcastle-library/",
-   "website": "https://kcls.bibliocommons.com/v2/events/6b03a91b0ad4ed003a055234",
-   "description": "Say “farewell” to 2026 and “hello” to 2027! Join the Newcastle Library and the Newcastle Arts Council for “Noon” Year’s Eve celebration as we get ready for the New Year! Join us in making a craft or two, set some New Year’s resolutions, and stay for the countdown to 12 pm (noon). Image sourced from the event website.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/clock-with-bright-spangles-table-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 415570,
-    "name": "Newcastle Library",
-    "address": "12901 Newcastle Way, Newcastle, WA, 98056-1331",
-    "city": "Newcastle"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 12:30:00"
-    }
-   ],
-   "lat": 47.5376954,
-   "lng": -122.1673219,
-   "geoApprox": false
-  },
-  {
-   "id": 478184,
-   "slug": "new-years-eve-celebration-at-greenwood-branch",
-   "title": "New Year’s Eve Celebration at Greenwood Branch",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-celebration-at-greenwood-branch/",
-   "website": "https://www.spl.org/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214021070",
-   "description": "Ring in the new year (a little early) at the Library! Join us for celebratory activities and a special countdown to the new year. Families of all ages are welcome, including caregivers.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/DgC5ZMV_412ivkBIuiNq0HHh-300x210.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411051,
-    "name": "Greenwood Branch Library",
-    "address": "8016 Greenwood Ave N, Seattle, WA, 98103-4229",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 12:00:00"
-    }
-   ],
-   "lat": 47.687404,
-   "lng": -122.354802,
-   "geoApprox": false
-  },
-  {
-   "id": 478190,
-   "slug": "noon-years-eve-dancing-through-the-decades",
-   "title": "Noon Year’s Eve: Dancing Through the Decades at the Lakewood Library",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-dancing-through-the-decades/",
-   "website": "https://sno-isle.bibliocommons.com/v2/events/6acd116929c3d600332f67d1",
-   "description": "Stop by and help us ring in the new year at our “Noon Year’s Eve” celebration! There will be activities for the entire family including a countdown to a balloon drop at 12pm. There will be face painting and balloon twisting provided by Paint with Melissa LLC. This year’s Celebration will include a theme: Dancing through the Decades! Participants are invited to dress in their favorite style from a ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/46173-disco-345118_1280-300x225.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 419708,
-    "name": "Lakewood Library",
-    "address": "6300 Wildaire Rd SW, Lakewood, WA, 98499-1321",
-    "city": "Lakewood"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 13:00:00"
-    }
-   ],
-   "lat": 47.1603406,
-   "lng": -122.5216871,
-   "geoApprox": false
-  },
-  {
-   "id": 478208,
-   "slug": "happy-noon-year-party-party-at-the-burien-library",
-   "title": "Happy “Noon” Year Party at the Burien Library",
-   "url": "https://www.parentmap.com/calendar/happy-noon-year-party-party-at-the-burien-library/",
-   "website": "https://kcls.bibliocommons.com/v2/events/6ae509fe901b02002cc64465",
-   "description": "Ring in the “Noon” Year on New Year’s Eve starting with two-time Guinness World Record holder Alex Zerbe, the Zaniac!, and then a countdown to noon and a bubble dance party. No registration required but space is limited. Image sourced from event website.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/AlexZerbe2027-1-300x169.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Arts + Culture",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411671,
-    "name": "Burien Library",
-    "address": "400 S.W. 152nd St., Burien, WA, 98166",
-    "city": "Burien"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:00:00",
-     "end": "2026-12-31 12:00:00"
-    }
-   ],
-   "lat": 47.4670722,
-   "lng": -122.339451,
-   "geoApprox": true
-  },
-  {
-   "id": 477744,
-   "slug": "noon-years-eve-party-at-the-woodmont-library",
-   "title": "Noon Year’s Eve Party at the Woodmont Library",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-party-at-the-woodmont-library/",
-   "website": "https://kcls.bibliocommons.com/v2/events/6b03a9430ad4ed003a055237",
-   "description": "Join us for a fun countdown to “noon” at the Woodmont Library as we get ready for the New Year! Decorate a craft or two as we celebrate together. Say farewell to 2026 and hello to 2027! Image sourced from the event website.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/clock-with-bright-spangles-table-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410875,
-    "name": "Woodmont Library",
-    "address": "26809 Pacific Hwy S, Des Moines, WA, 98198-9255",
-    "city": "Des Moines"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 11:30:00",
-     "end": "2026-12-31 12:30:00"
-    }
-   ],
-   "lat": 47.3610874,
-   "lng": -122.3082372,
-   "geoApprox": false
-  },
-  {
-   "id": 10072078,
-   "slug": "tulalip-lights-ice-s5",
-   "title": "Tulalip Lights & Ice",
-   "url": "https://www.parentmap.com/calendar/tulalip-lights-ice-s5/2026-12-31/",
-   "website": "https://www.quilcedavillage.com/TulalipLightsAndIce",
-   "description": "NOVEMBER 21, 2026 – JANUARY 10, 2027 Quil Ceda Village presents Tulalip Lights & Ice, a free-to-enter holiday event located at the Tulalip Amphitheatre featuring an ice-skating rink with real ice, holiday light display with over 10+ million lights, gifts and treats from local vendors, and fun activities for the whole family! Visit with Mr. & Mrs. Claus, The Grinch, and Buddy the Elf! Plus, enjoy a",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080050691-391655157_122110214720059906_5676837524220735427_n-331cd83f34d7-300x200.jpg",
-   "cost": "Free; ice skating $",
-   "free": true,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 415136,
-    "name": "Tulalip Amphitheatre",
-    "address": "10400 34th Ave NE, Tulalip, WA, 98271",
-    "city": "Tulalip"
-   },
-   "region": "North Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 12:00:00",
-     "end": "2026-12-31 22:30:00"
-    },
-    {
-     "start": "2027-01-01 12:00:00",
-     "end": "2027-01-01 22:30:00"
-    },
-    {
-     "start": "2027-01-02 12:00:00",
-     "end": "2027-01-02 22:30:00"
-    },
-    {
-     "start": "2027-01-03 12:00:00",
-     "end": "2027-01-03 22:30:00"
-    },
-    {
-     "start": "2027-01-04 12:00:00",
-     "end": "2027-01-04 22:30:00"
-    },
-    {
-     "start": "2027-01-05 12:00:00",
-     "end": "2027-01-05 22:30:00"
-    },
-    {
-     "start": "2027-01-06 12:00:00",
-     "end": "2027-01-06 22:30:00"
-    },
-    {
-     "start": "2027-01-07 12:00:00",
-     "end": "2027-01-07 22:30:00"
-    },
-    {
-     "start": "2027-01-08 12:00:00",
-     "end": "2027-01-08 22:30:00"
-    },
-    {
-     "start": "2027-01-09 12:00:00",
-     "end": "2027-01-09 22:30:00"
-    },
-    {
-     "start": "2027-01-10 12:00:00",
-     "end": "2027-01-10 22:30:00"
-    }
-   ],
-   "lat": 48.0656302,
-   "lng": -122.286878,
-   "geoApprox": true
-  },
-  {
-   "id": 10082295,
-   "slug": "forum-social-house-candyland-new-years-eve",
-   "title": "Forum Social House Candyland New Year’s Eve",
-   "url": "https://www.parentmap.com/calendar/forum-social-house-candyland-new-years-eve/2026-12-31/1/",
-   "website": "https://www.forumsocialhouse.com/famnye",
-   "description": "Can’t stay out late? Bring the whole family to CANDYLAND! Bellevue’s one-of-a kind FAMILY NYE experience. We will be hosting TWO Family New Years Eve Parties this year. This event is for the 12pm-3pm Party only. All Ages // Family Friendly. Get Ready to PLAY! Please Note: Admission to one Candyland event does NOT grant access to the other event. Each event requires its own ticket. NYE COUNTDOWN CE",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188215697-ecm2022-1-45066e6119ce-300x200.jpg",
-   "cost": "$5 – $33.85",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 416785,
-    "name": "The Forum Social House",
-    "address": "700 Bellevue Way NE STE 300, Bellevue, WA, 98004",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 12:00:00",
-     "end": "2026-12-31 15:00:00"
-    },
-    {
-     "start": "2026-12-31 17:00:00",
-     "end": "2026-12-31 20:00:00"
-    }
-   ],
-   "lat": 47.6144219,
-   "lng": -122.192337,
-   "geoApprox": true
-  },
-  {
-   "id": 10078041,
-   "slug": "gingerbread-afternoon-tea-at-the-george",
-   "title": "Gingerbread Afternoon Tea at The George",
-   "url": "https://www.parentmap.com/calendar/gingerbread-afternoon-tea-at-the-george/2026-12-31/",
-   "website": "https://www.fairmont.com/en/hotels/seattle/fairmont-olympic-hotel/holiday-season-in-seattle---fairmont-olympic-hotel.html",
-   "description": "A Seattle tradition since 1924, Fairmont Olympic welcomes the holidays with festive Afternoon Tea featuring savory tea sandwiches, pastries, famous scones, a holiday dessert cart, gingerbread-inspired treats, and resident piano performances on select dates. Advance reservations required. 48-hours cancellation applies. Vegetarian, vegan and children’s tea menus are also available.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Gingerbread-Tea-Websize-300x200.jpg",
-   "cost": "$55 – $125",
-   "free": false,
-   "categories": [
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [
-    "Baby",
-    "Toddlers + Preschoolers",
-    "Elementary",
-    "Tweens + Teens",
-    "Adults"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 413077,
-    "name": "Fairmont Olympic Hotel",
-    "address": "411 University St., Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 12:30:00",
-     "end": "2026-12-31 15:30:00"
-    }
-   ],
-   "lat": 47.6080625,
-   "lng": -122.3339285,
-   "geoApprox": false
-  },
-  {
-   "id": 419281,
-   "slug": "new-years-celebration-0",
-   "title": "New Year’s Celebration at My Gym Kent",
-   "url": "https://www.parentmap.com/calendar/new-years-celebration-0/",
-   "website": "https://www.mygym.com/kent/events",
-   "description": "Let’s ring in the new year with a New Year’s Celebration! We will have an EPIC dance party with bubbles, games, gymnastics, free play, and more! Sign up now – you won’t want to miss this amazing event!! Don’t wait, spaces will fill up FAST! WHEN: Wednesday, Dec. 31st TIME: 1:00-1:45pm COST: 1st child $15, select 2+ sessions for siblings All children are required to wear My Gym grip socks. Please p",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1774038104522-nye-new-years-celebration-fb-event-1200x628-1-199a8004b77a-300x157.jpg",
-   "cost": "$15",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 413390,
-    "name": "My Gym Kent",
-    "address": "24030 132nd Ave SE, Kent, WA, 98042",
-    "city": "Kent"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 13:00:00",
-     "end": "2026-12-31 13:45:00"
-    }
-   ],
-   "lat": 47.3860334,
-   "lng": -122.164777,
-   "geoApprox": false
-  },
-  {
-   "id": 10064923,
-   "slug": "disneys-beauty-and-the-beast-at-the-paramount-theatre",
-   "title": "Disney’s ‘Beauty and the Beast’ at the Paramount Theatre",
-   "url": "https://www.parentmap.com/calendar/disneys-beauty-and-the-beast-at-the-paramount-theatre/2026-12-31/",
-   "website": "https://seattle.broadway.com/shows/disneys-beauty-and-the-beast/",
-   "description": "Be Our Guest at Disney’s enchanting and beloved musical of Beauty and the Beast, the breathtaking musical filled with the romance and grandeur audiences know and love. This enchanting and timeless tale has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our G",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/S5-KyraBelleJohnsonandFergieL.Philippe.Disney27sBeautyandtheBeast.PhotobyMatthewMurphy.28c29Disney-300x200.jpg",
-   "cost": "Starting at $",
-   "free": false,
-   "categories": [
-    "Arts + Culture"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412280,
-    "name": "Paramount Theatre",
-    "address": "911 Pine St, Seattle, WA, 98101-1818",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 13:00:00",
-     "end": "2026-12-31 15:30:00"
-    },
-    {
-     "start": "2027-01-02 14:00:00",
-     "end": "2027-01-02 16:30:00"
-    },
-    {
-     "start": "2027-01-02 19:30:00",
-     "end": "2027-01-02 22:00:00"
-    },
-    {
-     "start": "2027-01-03 13:00:00",
-     "end": "2027-01-03 15:30:00"
-    },
-    {
-     "start": "2027-01-03 18:30:00",
-     "end": "2027-01-03 21:00:00"
-    }
-   ],
-   "lat": 47.6132449,
-   "lng": -122.331356,
-   "geoApprox": false
-  },
-  {
-   "id": 478200,
-   "slug": "afternoon-years-eve-with-alex-zerbes-zaniac-comedy-show",
-   "title": "Afternoon Year’s Eve with Alex Zerbe’s Zaniac Comedy Show",
-   "url": "https://www.parentmap.com/calendar/afternoon-years-eve-with-alex-zerbes-zaniac-comedy-show/",
-   "website": "https://calendar.piercecountylibrary.org/event/17399754",
-   "description": "Pierce County Library System invites you to celebrate the new year with crafts, comedy and a countdown to three in the afternoon! Join us at the Milton Activity Center for a family-friendly New Year’s Eve celebration. Crafts and dancing will begin at 1:30 p.m. followed by Alex Zerbe’s Zaniac Comedy Show at 2 p.m. We will ring in the new year together with a fun countdown to 3 p.m. (which is midnig",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/AlexZerbe2027-300x169.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Arts + Culture",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 478206,
-    "name": "Milton Activity Center",
-    "address": "1000 Laurel St, Milton, 98354",
-    "city": "Milton"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 13:30:00",
-     "end": "2026-12-31 15:00:00"
-    }
-   ],
-   "lat": 47.2492571,
-   "lng": -122.3216707,
-   "geoApprox": false
-  },
-  {
-   "id": 10086393,
-   "slug": "coliseum-of-light-let-there-be-light",
-   "title": "Coliseum of Art: Let There Be Light",
-   "url": "https://www.parentmap.com/calendar/coliseum-of-light-let-there-be-light/2026-12-31/",
-   "website": "https://coliseumofart.org/let-there-be-light",
-   "description": "Seattle gets dark at 4:30. We’re turning the lights on. Let There Be Light fills the historic Coliseum at Fifth and Pike with light art: glowing sculpture, projection, and interactive pieces that respond to you. It’s all indoors, so the weather doesn’t matter. Come after work, on a weekend afternoon, or whenever the short days start to get to you. Admission is free. Stay five minutes or an hour. I",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-140531-300x300.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Festivals + Community"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 477477,
-    "name": "The Coliseum",
-    "address": "500 Pike St, Seattle, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 14:00:00",
-     "end": "2026-12-31 20:00:00"
-    },
-    {
-     "start": "2027-01-06 14:00:00",
-     "end": "2027-01-06 20:00:00"
-    },
-    {
-     "start": "2027-01-07 14:00:00",
-     "end": "2027-01-07 20:00:00"
-    },
-    {
-     "start": "2027-01-08 14:00:00",
-     "end": "2027-01-08 20:00:00"
-    },
-    {
-     "start": "2027-01-13 14:00:00",
-     "end": "2027-01-13 20:00:00"
-    },
-    {
-     "start": "2027-01-14 14:00:00",
-     "end": "2027-01-14 20:00:00"
-    },
-    {
-     "start": "2027-01-15 14:00:00",
-     "end": "2027-01-15 20:00:00"
-    },
-    {
-     "start": "2027-01-20 14:00:00",
-     "end": "2027-01-20 20:00:00"
-    },
-    {
-     "start": "2027-01-21 14:00:00",
-     "end": "2027-01-21 20:00:00"
-    },
-    {
-     "start": "2027-01-22 14:00:00",
-     "end": "2027-01-22 20:00:00"
-    },
-    {
-     "start": "2027-01-27 14:00:00",
-     "end": "2027-01-27 20:00:00"
-    },
-    {
-     "start": "2027-01-28 14:00:00",
-     "end": "2027-01-28 20:00:00"
-    },
-    {
-     "start": "2027-01-29 14:00:00",
-     "end": "2027-01-29 20:00:00"
-    }
-   ],
-   "lat": 47.6109217,
-   "lng": -122.3355117,
-   "geoApprox": false
-  },
-  {
-   "id": 477748,
-   "slug": "new-years-eve-arts-and-crafts-party-at-kent-panther-lake-library",
-   "title": "New Year’s Eve Arts and Crafts Party at Kent Panther Lake Library",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-arts-and-crafts-party-at-kent-panther-lake-library/",
-   "website": "https://kcls.bibliocommons.com/v2/events/6adfaa9de06996003a860d4c",
-   "description": "We’re celebrating the New Year with crafting! Drop in and create something at the library! We have a ton of supplies just waiting to be turned into something awesome. Registration not required. For ages 6 to 18.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/fotoblend-carnival-7023288_1280-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 414521,
-    "name": "Kent Panther Lake Library",
-    "address": "20500 108th Avenue SE, Kent, WA, 98031",
-    "city": "Kent"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 14:30:00",
-     "end": "2026-12-31 16:00:00"
-    }
-   ],
-   "lat": 47.4184527,
-   "lng": -122.1967247,
-   "geoApprox": false
-  },
-  {
-   "id": 427861,
-   "slug": "bellevue-new-years-eve-night-market",
-   "title": "Bellevue New Year’s Eve Night Market",
-   "url": "https://www.parentmap.com/calendar/bellevue-new-years-eve-night-market/",
-   "website": "https://ahgcares.org/bellevue-nye-night-market",
-   "description": "Presented by AHG Cares and in partnership with Amazon, the Bellevue New Year’s Eve Night Market takes place on December 31 and draws thousands to Downtown Bellevue’s historic Old Main Street. From 3–9 p.m., guests explore more than 50 local craft, food, and beverage vendors, celebrating the creativity and culture of the Eastside while ringing in the new year. For the fifth year, AHG Cares is thril",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189023692-screenshot-2024-12-16-155056-58fde2f382e2-300x177.png",
-   "cost": "Free; items for purchase",
-   "free": true,
-   "categories": [
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 427862,
-    "name": "Downtown Bellevue Main Street",
-    "address": "Main Street between 103rd Ave NE and 100th Ave NE, Bellevue, WA, 98004",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 15:00:00",
-     "end": "2026-12-31 21:00:00"
-    }
-   ],
-   "lat": 47.6144219,
-   "lng": -122.192337,
-   "geoApprox": true
-  },
-  {
-   "id": 474651,
-   "slug": "first-night-underwater-odyssey",
-   "title": "First Night Underwater Odyssey",
-   "url": "https://www.parentmap.com/calendar/first-night-underwater-odyssey/",
-   "website": "https://www.theproductionalliance.org/firstnight",
-   "description": "First Night Port Townsend: Underwater Odyssey December 31st, 2026 | 3–7 PM | Downtown Port Townsend, WA Ring in the New Year with a magical coastal celebration in historic downtown Port Townsend! Presented by The Production Alliance, First Night Port Townsend: Underwater Odyssey transforms this charming Victorian seaport into a vibrant, ocean-inspired celebration filled with live music, circus per",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Screenshot-2026-11-19-083505-300x236.png",
-   "cost": "By donation; circus show requires a ticket",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 474102,
-    "name": "Downtown Port Townsend",
-    "address": "250 Madison, Port Townsend, WA, 98368",
-    "city": "Port Townsend"
-   },
-   "region": "Greater Puget Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 15:00:00",
-     "end": "2026-12-31 19:00:00"
-    }
-   ],
-   "lat": 48.1161771,
-   "lng": -122.753612,
-   "geoApprox": false
-  },
-  {
-   "id": 482987,
-   "slug": "glow-family-new-years-eve-party",
-   "title": "Glow Family New Year’s Eve Party",
-   "url": "https://www.parentmap.com/calendar/glow-family-new-years-eve-party/",
-   "website": "https://www.eventbrite.com/e/glow-family-nye-27-3pm-6pm-seattle-tickets-2004687747016?aff=ebdsshcopyurl&amp;utm-campaign=social&amp;utm-content=attendeeshare&amp;utm-medium=discovery&amp;utm-term=es1-listing-c",
-   "description": "Join us at Pacific Place for a kid-friendly New Year’s Eve celebration! Kick off the festivities at 3 PM with an unforgettable afternoon of music, dancing, sweet treats, special character appearances, and plenty of GLOW! Dress up in your favorite party gear, grab a glow necklace and get ready to dance the afternoon away with the whole family. Meet and take photos with special guest characters as t",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/Glow-Family-NYE-Kids-Party-STUDY-OPTION-1-REVISED-300x150.png",
-   "cost": "$28.52",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday",
-    "Parent + Caregiver"
-   ],
-   "ages": [
-    "Toddlers + Preschoolers",
-    "Elementary",
-    "Adults"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 415834,
-    "name": "Pacific Place",
-    "address": "600 Pine St., Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 15:00:00",
-     "end": "2026-12-31 18:00:00"
-    }
-   ],
-   "lat": 47.6128833,
-   "lng": -122.335289,
-   "geoApprox": false
-  },
-  {
-   "id": 10068322,
-   "slug": "paddlesmash-family-pickleball-2",
-   "title": "PaddleSmash Family Pickleball",
-   "url": "https://www.parentmap.com/calendar/paddlesmash-family-pickleball-2/2026-12-31/",
-   "website": "http://register.bellevuewa.gov",
-   "description": "PaddleSmash is a new game that combines the best elements of Pickleball and Roundnet into a fun and easy-to-learn game. All equipment is provided and youth must be supervised at all times. Adults can assist as needed but no adult vs adult play is allowed in this youth program.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/Screenshot-2026-09-24-121818-300x300.png",
-   "cost": "$4",
-   "free": false,
-   "categories": [
-    "Play + Recreation"
-   ],
-   "ages": [
-    "Elementary",
-    "Tweens + Teens"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 412365,
-    "name": "North Bellevue Community Center",
-    "address": "4063 148th Ave NE, Bellevue, WA, 98007-3118",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 15:30:00",
-     "end": "2026-12-31 17:30:00"
-    }
-   ],
-   "lat": 47.6474719,
-   "lng": -122.1451015,
-   "geoApprox": false
-  },
-  {
-   "id": 10061930,
-   "slug": "34328",
-   "title": "Renton’s Clam Lights",
-   "url": "https://www.parentmap.com/calendar/34328/2026-12-31/",
-   "website": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
-   "description": "Celebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park! Kick off the holiday season at Renton’s Clam Lights Opening Night Celebration! Join us as Gene Coulon Memorial Beach Park comes alive with twinkling lights, festive music, and holiday cheer for the whole family. Enjoy a tree lighting ceremony, holiday music atmosphere, and the arriva",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189909588-6x4a5615-5a22415c84dd-300x135.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 414354,
-    "name": "Gene Coulon Memorial Park",
-    "address": "1201 Lake Washington Blvd N, Renton, WA, 98056-2567",
-    "city": "Renton"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 16:00:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-01 16:00:00",
-     "end": "2027-01-01 21:00:00"
-    },
-    {
-     "start": "2027-01-02 16:00:00",
-     "end": "2027-01-02 21:00:00"
-    },
-    {
-     "start": "2027-01-03 16:00:00",
-     "end": "2027-01-03 21:00:00"
-    }
-   ],
-   "lat": 47.5069748,
-   "lng": -122.2025231,
-   "geoApprox": false
-  },
-  {
-   "id": 10079203,
-   "slug": "wildlanterns-at-woodland-park-zoo",
-   "title": "WildLanterns at Woodland Park Zoo",
-   "url": "https://www.parentmap.com/calendar/wildlanterns-at-woodland-park-zoo/2026-12-31/",
-   "website": "https://www.zoo.org/wildlanterns",
-   "description": "From Antarctica to Africa: A World of Discovery Awaits! One planet. Seven continents. Endless wonder. Step into a world of light and wonder as WildLanterns presented by Kaiser Permanente takes guests on an unforgettable adventure across the seven continents and beneath the ocean’s surface. From the frozen realms of Antarctica to the vibrant rainforests of South America, every turn reveals breathta",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185756265-unnamed---2024-10-15t154035812-8e8a6eb1f8a0-300x225.jpg",
-   "cost": "Free – $55",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410860,
-    "name": "Woodland Park Zoo",
-    "address": "5500 Phinney Ave N, Seattle, WA, 98103",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 16:00:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-01 16:00:00",
-     "end": "2027-01-01 21:00:00"
-    },
-    {
-     "start": "2027-01-02 16:00:00",
-     "end": "2027-01-02 21:00:00"
-    },
-    {
-     "start": "2027-01-03 16:00:00",
-     "end": "2027-01-03 21:00:00"
-    },
-    {
-     "start": "2027-01-07 16:00:00",
-     "end": "2027-01-07 21:00:00"
-    },
-    {
-     "start": "2027-01-08 16:00:00",
-     "end": "2027-01-08 21:00:00"
-    },
-    {
-     "start": "2027-01-09 16:00:00",
-     "end": "2027-01-09 21:00:00"
-    },
-    {
-     "start": "2027-01-10 16:00:00",
-     "end": "2027-01-10 21:00:00"
-    },
-    {
-     "start": "2027-01-14 16:00:00",
-     "end": "2027-01-14 21:00:00"
-    },
-    {
-     "start": "2027-01-15 16:00:00",
-     "end": "2027-01-15 21:00:00"
-    },
-    {
-     "start": "2027-01-16 16:00:00",
-     "end": "2027-01-16 21:00:00"
-    },
-    {
-     "start": "2027-01-17 16:00:00",
-     "end": "2027-01-17 21:00:00"
-    }
-   ],
-   "lat": 47.6685211,
-   "lng": -122.3528737,
-   "geoApprox": false
-  },
-  {
-   "id": 10082227,
-   "slug": "the-toy-room-holiday-pop-up-at-fog-room",
-   "title": "The Toy Room Holiday Pop-up at Fog Room",
-   "url": "https://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-31/",
-   "website": "https://www.fogroomseattle.com/the-toy-room/",
-   "description": "Rediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by Hilton! From November 15, 2026, through January 3, 2027, Fog Room Rooftop Lounge transforms into a whimsical, vintage toy shop-inspired holiday wonderland, complete with nostalgic décor, festive cocktails, seasonal bites and sweeping views of ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Toy-Room-Teaser-Assets-6-300x169.png",
-   "cost": "Free; items for purchase",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [
-    "Adults"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 473821,
-    "name": "Fog Room Rooftop Lounge",
-    "address": "1610 2nd Ave, Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 16:00:00",
-     "end": "2026-12-31 23:59:00"
-    },
-    {
-     "start": "2027-01-01 16:00:00",
-     "end": "2027-01-01 23:59:00"
-    },
-    {
-     "start": "2027-01-02 16:00:00",
-     "end": "2027-01-02 23:59:00"
-    },
-    {
-     "start": "2027-01-03 16:00:00",
-     "end": "2027-01-03 23:59:00"
-    }
-   ],
-   "lat": 47.6109352,
-   "lng": -122.3401156,
-   "geoApprox": false
-  },
-  {
-   "id": 478179,
-   "slug": "up-and-atom-steam-into-2027",
-   "title": "Up and Atom: STEAM into 2027 at the Wheelock Library",
-   "url": "https://www.parentmap.com/calendar/up-and-atom-steam-into-2027/",
-   "website": "https://tacoma.bibliocommons.com/v2/events/6ac14630035faf0033da1b7a",
-   "description": "Join us for Up and Atom STEAM Days where we try out different STEAM and craft activities. Ring in the new year on New Year’s Eve with science, creativity, and discovery! This week participants race balloon rockets, design a simple launcher that sends “confetti” the farthest, and build a New Year’s Eve ball drop to start the year off with imagination and innovation.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/up-and-atom_web-300x150.png",
-   "cost": "",
-   "free": false,
-   "categories": [
-    "Education + Learning",
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411284,
-    "name": "Wheelock Library",
-    "address": "3722 North 26th st. Tacoma, Wa 98407, Tacoma, WA, 98407",
-    "city": "Tacoma"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 16:00:00",
-     "end": "2026-12-31 17:30:00"
-    }
-   ],
-   "lat": 47.270815,
-   "lng": -122.486553,
-   "geoApprox": true
-  },
-  {
-   "id": 10073421,
-   "slug": "garden-dlights",
-   "title": "Garden d’Lights",
-   "url": "https://www.parentmap.com/calendar/garden-dlights/2026-12-31/",
-   "website": "https://bellevuebotanical.org/garden-dlights/",
-   "description": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights in whimsical shapes of plants, flowers, birds, animals, and cascading waterfalls, all set amid the Garden’s natural beauty. Now celebrating its 32nd year, this beloved family event continues to enchant visitors with festive charm and imagin",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775152545438-gdl-2017-rr-024-andi-saiorse-caoilinn-e-smaller-fc51bc150614-300x200.jpg",
-   "cost": "$5 – $10",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 410784,
-    "name": "Bellevue Botanical Garden",
-    "address": "12001 Main St, Bellevue, WA, 98005-3529",
-    "city": "Bellevue"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 16:30:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-01 16:30:00",
-     "end": "2027-01-01 21:00:00"
-    },
-    {
-     "start": "2027-01-02 16:30:00",
-     "end": "2027-01-02 21:00:00"
-    },
-    {
-     "start": "2027-01-03 16:30:00",
-     "end": "2027-01-03 21:00:00"
-    }
-   ],
-   "lat": 47.6091443,
-   "lng": -122.179506,
-   "geoApprox": false
-  },
-  {
-   "id": 10073506,
-   "slug": "56485-2",
-   "title": "Zoolights",
-   "url": "https://www.parentmap.com/calendar/56485-2/2026-12-31/",
-   "website": "https://www.pdza.org/event/zoolights/",
-   "description": "Stroll through a magical world with over 1.5 million sparkling lights. A classic holiday tradition, Zoolights has dazzled our community for 39 years. Our aquariums are closed and animals are sleeping during Zoolights. Visit during the day to see your favorite animals. Closed Dec. 24 & 25. Zoolights is presented by BECU. See the zoo transform into a colorful winter wonderland with over 1.5 million ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079644677-kgc_66212-bc4fcc003c7e-300x196.jpg",
-   "cost": "$2 – $20",
-   "free": false,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 411987,
-    "name": "Point Defiance Zoo & Aquarium",
-    "address": "5400 N Pearl St, Tacoma, WA, 98407-3224",
-    "city": "Tacoma"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 16:30:00",
-     "end": "2026-12-31 22:00:00"
-    },
-    {
-     "start": "2027-01-01 16:30:00",
-     "end": "2027-01-01 22:00:00"
-    },
-    {
-     "start": "2027-01-02 16:30:00",
-     "end": "2027-01-02 22:00:00"
-    },
-    {
-     "start": "2027-01-03 16:30:00",
-     "end": "2027-01-03 22:00:00"
-    }
-   ],
-   "lat": 47.3050982,
-   "lng": -122.5209595,
-   "geoApprox": false
-  },
-  {
-   "id": 10019511,
-   "slug": "central-cinemas-cartoon-happy-hour",
-   "title": "Central Cinema’s Cartoon Happy Hour",
-   "url": "https://www.parentmap.com/calendar/central-cinemas-cartoon-happy-hour/2026-12-31/",
-   "website": "https://central-cinema.com/movie/cartoon-happy-hour",
-   "description": "It’s the Happiest Hour for the whole family! Two hours of classic cartoons to get your weekend started off right. We have kid friendly snacks and drinks. We also have adult friendly snacks and drinks! Every Thursday 5:00 until 7:00. Admission is Free, No tickets are needed, just show up!",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188425651-unnamed---2025-10-02t152849293-ef324aaee597-300x150.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Arts + Culture"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 418752,
-    "name": "Central Cinema",
-    "address": "1411 21st Ave, Seattle, WA, 98122-2903",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 17:00:00",
-     "end": "2026-12-31 19:00:00"
-    }
-   ],
-   "lat": 47.6131858,
-   "lng": -122.3052878,
-   "geoApprox": false
-  },
-  {
-   "id": 10069529,
-   "slug": "winterfest-campus-lighting",
-   "title": "Winterfest Campus Lighting",
-   "url": "https://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-31/",
-   "website": "https://seattlecenter.com/events/featured-events/winterfest",
-   "description": "We are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds. Pop by Seattle Center after dark and delight in the wonderland of light! Sponsored by Climate Pledge Arena. Image credit: Nancy Chaney",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/admin-ajax-1-300x171.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 416458,
-    "name": "Seattle Center Campus",
-    "address": "305 Harrison Street, Seattle, WA, 98109",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 17:00:00",
-     "end": "2026-12-31 21:00:00"
-    }
-   ],
-   "lat": 47.621462,
-   "lng": -122.3509886,
-   "geoApprox": false
-  },
-  {
-   "id": 10073469,
-   "slug": "redmond-lights",
-   "title": "Redmond Lights",
-   "url": "https://www.parentmap.com/calendar/redmond-lights/2026-12-31/",
-   "website": "https://www.redmond.gov/1139/Redmond-Lights",
-   "description": "A free, month-long celebration of light and art in Downtown Park & Esterra Park. Saturday, Dec. 5, 2026 – Monday, Jan. 4, 2027 Image sourced from event organizer.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/10/admin-ajax-300x150.jpg",
-   "cost": "",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": null,
-   "region": "Pacific Northwest",
-   "occurrences": [
-    {
-     "start": "2026-12-31 17:00:00",
-     "end": "2026-12-31 23:00:00"
-    },
-    {
-     "start": "2027-01-01 17:00:00",
-     "end": "2027-01-01 23:00:00"
-    },
-    {
-     "start": "2027-01-02 17:00:00",
-     "end": "2027-01-02 23:00:00"
-    },
-    {
-     "start": "2027-01-03 17:00:00",
-     "end": "2027-01-03 23:00:00"
-    },
-    {
-     "start": "2027-01-04 17:00:00",
-     "end": "2027-01-04 23:00:00"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "geoApprox": false
-  },
-  {
-   "id": 10071845,
-   "slug": "18360-s2",
-   "title": "Fantasy Lights",
-   "url": "https://www.parentmap.com/calendar/18360-s2/2026-12-31/",
-   "website": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
-   "description": "Fantasy Lights at Spanaway Park is the largest holiday drive-through display in the Northwest, featuring nearly 300 elaborate displays and thousands of sparkling lights. The beautiful 2-mile drive along Spanaway Lake has become a memorable tradition for the entire family. Open Daily: 5:30-9:00 p.m. | November 27, 2026 – January 3, 2027 Our show will run every night, including holidays, from Novemb",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080218180-141218_fantasylights_62-df40dbe6b281-300x200.jpg",
-   "cost": "$10 – $20",
-   "free": false,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 413842,
-    "name": "Spanaway Park",
-    "address": "1000 Military Road South, Spanaway, WA, 98387",
-    "city": "Spanaway"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 17:30:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-01 17:30:00",
-     "end": "2027-01-01 21:00:00"
-    },
-    {
-     "start": "2027-01-02 17:30:00",
-     "end": "2027-01-02 21:00:00"
-    },
-    {
-     "start": "2027-01-03 17:30:00",
-     "end": "2027-01-03 21:00:00"
-    }
-   ],
-   "lat": 47.122246,
-   "lng": -122.446292,
-   "geoApprox": false
-  },
-  {
-   "id": 10088189,
-   "slug": "shorelights-winter-light-display-0",
-   "title": "ShoreLights Winter Light Display",
-   "url": "https://www.parentmap.com/calendar/shorelights-winter-light-display-0/2026-12-31/",
-   "website": "https://www.destinationshoreline.com/shorelights",
-   "description": "About ShoreLights Celebrate the magic of the season at ShoreLights, a free, family-friendly holiday lights experience located near Shoreline City Hall. Wander through a sparkling winter wonderland filled with glowing installations, twinkling trees, and festive displays that light up the night. Bundle up, bring your loved ones, and make ShoreLights part of your holiday season. Special Dates: Visit ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080066777-shorelights2025-2690-155cba677ff7-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 413304,
-    "name": "Park at Town Center (Shoreline)",
-    "address": "17560 Aurora Ave N, Shoreline, WA, 98133",
-    "city": "Shoreline"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 17:30:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-01 17:30:00",
-     "end": "2027-01-01 21:00:00"
-    },
-    {
-     "start": "2027-01-02 17:30:00",
-     "end": "2027-01-02 21:00:00"
-    }
-   ],
-   "lat": 47.7568058,
-   "lng": -122.3460534,
-   "geoApprox": false
-  },
-  {
-   "id": 10075770,
-   "slug": "holiday-docks",
-   "title": "Holiday on the Docks",
-   "url": "https://www.parentmap.com/calendar/holiday-docks/2026-12-31/",
-   "website": "https://www.edmondsholidays.com/holidaycalendar/holiday-on-the-docks",
-   "description": "Visit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January 3rd.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079862448-holiday-on-the-docks-a1b793741da0-300x225.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 425856,
-    "name": "Port of Edmonds Marina",
-    "address": "358 Admiral Way, Edmonds, WA, 98020",
-    "city": "Edmonds"
-   },
-   "region": "North Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 18:00:00",
-     "end": "2026-12-31 21:30:00"
-    },
-    {
-     "start": "2027-01-01 18:00:00",
-     "end": "2027-01-01 21:30:00"
-    },
-    {
-     "start": "2027-01-02 18:00:00",
-     "end": "2027-01-02 21:30:00"
-    },
-    {
-     "start": "2027-01-03 18:00:00",
-     "end": "2027-01-03 21:30:00"
-    }
-   ],
-   "lat": 47.8091423,
-   "lng": -122.3883575,
-   "geoApprox": false
-  },
-  {
-   "id": 429802,
-   "slug": "des-moines-burning-boat-festival",
-   "title": "Des Moines Burning Boat Festival",
-   "url": "https://www.parentmap.com/calendar/des-moines-burning-boat-festival/",
-   "website": "https://www.facebook.com/events/28770525455981784",
-   "description": "New Year’s Eve | 6–9 p.m. | Des Moines Marina Pier North Parking Lot** Ring in 2027 at this family-friendly celebration benefiting the City of Des Moines Community Enrichment Services, including Parks and Recreation youth scholarships. Warm up around **22 fire pits—10 more than last year**—and enjoy s’mores, hot cocoa, food trucks, beer and wine, and music from Plutonium Media Productions. Kids ca",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080290639-screenshot-2023-12-18-100947-392c1a47ef8f-300x165.png",
-   "cost": "$5 – $25",
-   "free": false,
-   "categories": [
-    "Play + Recreation",
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412183,
-    "name": "Des Moines Marina",
-    "address": "410 S 222nd St, Des Moines, WA, 98198",
-    "city": "Des Moines"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 18:00:00",
-     "end": "2026-12-31 21:00:00"
-    }
-   ],
-   "lat": 47.4031764,
-   "lng": -122.3284836,
-   "geoApprox": false
-  },
-  {
-   "id": 10068535,
-   "slug": "tacoma-light-trail",
-   "title": "Tacoma Light Trail",
-   "url": "https://www.parentmap.com/calendar/tacoma-light-trail/2026-12-31/",
-   "website": "https://www.tacomalighttrail.org/",
-   "description": "The Tacoma Light Trail is a free annual winter festival of light art in downtown Tacoma that feature outdoor performances, dragon parades, lumens concerts, a lighted bike ride, illuminated art throughout downtown, and much more. It will start with workshops and events in November and finish with the light trail and events on Dec 31, 2026 – January 17, 2027.",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/1-300x300.png",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Arts + Culture",
-    "Festivals + Community",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 422003,
-    "name": "Tollefson Plaza",
-    "address": "Commerce Street, Tacoma, WA, 98402",
-    "city": "Tacoma"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 18:00:00",
-     "end": "2026-12-31 22:00:00"
-    },
-    {
-     "start": "2027-01-01 18:00:00",
-     "end": "2027-01-01 22:00:00"
-    },
-    {
-     "start": "2027-01-02 18:00:00",
-     "end": "2027-01-02 22:00:00"
-    },
-    {
-     "start": "2027-01-03 18:00:00",
-     "end": "2027-01-03 22:00:00"
-    },
-    {
-     "start": "2027-01-04 18:00:00",
-     "end": "2027-01-04 22:00:00"
-    },
-    {
-     "start": "2027-01-05 18:00:00",
-     "end": "2027-01-05 22:00:00"
-    },
-    {
-     "start": "2027-01-06 18:00:00",
-     "end": "2027-01-06 22:00:00"
-    },
-    {
-     "start": "2027-01-07 18:00:00",
-     "end": "2027-01-07 22:00:00"
-    },
-    {
-     "start": "2027-01-08 18:00:00",
-     "end": "2027-01-08 22:00:00"
-    },
-    {
-     "start": "2027-01-09 18:00:00",
-     "end": "2027-01-09 22:00:00"
-    },
-    {
-     "start": "2027-01-10 18:00:00",
-     "end": "2027-01-10 22:00:00"
-    },
-    {
-     "start": "2027-01-11 18:00:00",
-     "end": "2027-01-11 22:00:00"
-    },
-    {
-     "start": "2027-01-12 18:00:00",
-     "end": "2027-01-12 22:00:00"
-    },
-    {
-     "start": "2027-01-13 18:00:00",
-     "end": "2027-01-13 22:00:00"
-    },
-    {
-     "start": "2027-01-14 18:00:00",
-     "end": "2027-01-14 22:00:00"
-    },
-    {
-     "start": "2027-01-15 18:00:00",
-     "end": "2027-01-15 22:00:00"
-    },
-    {
-     "start": "2027-01-16 18:00:00",
-     "end": "2027-01-16 22:00:00"
-    },
-    {
-     "start": "2027-01-17 18:00:00",
-     "end": "2027-01-17 22:00:00"
-    }
-   ],
-   "lat": 47.2475006,
-   "lng": -122.4381174,
-   "geoApprox": false
-  },
-  {
-   "id": 10064139,
-   "slug": "tps-center-theatre-presents-a-klingon-christmas-carol",
-   "title": "TPS Center Theatre Presents ‘A Klingon Christmas Carol’",
-   "url": "https://www.parentmap.com/calendar/tps-center-theatre-presents-a-klingon-christmas-carol/2026-12-31/",
-   "website": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
-   "description": "Scrooge has no honor, nor any courage. Can three ghosts help him to become the true warrior he ought to be in time to save Tiny Tim from a horrible fate? Performed in the original Klingon with English supertitles, and narrative analysis from The Vulcan Institute of Cultural Anthropology. The Dickens classic tale of ghosts and redemption adapted to reflect the Warrior Code of Honor and then transla",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/Latitude-KCC-Dec2026-Social-Square-1-300x300.png",
-   "cost": "$45 – $65",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Seasonal + Holiday"
-   ],
-   "ages": [
-    "Elementary",
-    "Tweens + Teens",
-    "Adults"
-   ],
-   "virtual": false,
-   "venue": {
-    "id": 413907,
-    "name": "The Center Theatre at Seattle Center",
-    "address": "305 Harrison St, Seattle, WA, 98109-4623",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 19:00:00",
-     "end": "2026-12-31 21:00:00"
-    },
-    {
-     "start": "2027-01-02 14:00:00",
-     "end": "2027-01-02 16:00:00"
-    }
-   ],
-   "lat": 47.621462,
-   "lng": -122.3509886,
-   "geoApprox": false
-  },
-  {
-   "id": 477544,
-   "slug": "new-years-eve-service-time-to-party",
-   "title": "New Year’s Eve Service – Time to Party!",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-service-time-to-party/",
-   "website": "https://secure.spiritualliving.org/event-detail?event=39100",
-   "description": "Rev. Dr. Kathianne Lewis will give her final talk at CSL Seattle and recall the good times and learning opportunities. Musical Guest: Marina Christopher Bringing little ones? We’ve got you covered! Children are invited to enjoy a fun evening of holiday-themed activities, stories, crafts, and connection while you relax and enjoy the service. Youth childcare is available from 7:00-8:00 PM. Come cele",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/Parent-Map-NYE-event-calendar-1080x720-px-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [
-    "Baby",
-    "Toddlers + Preschoolers",
-    "Elementary",
-    "Tweens + Teens",
-    "Adults"
-   ],
-   "virtual": true,
-   "venue": {
-    "id": 411156,
-    "name": "Center for Spiritual Living Seattle",
-    "address": "6318 Linden Ave N, Seattle, WA, 98103",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 19:00:00",
-     "end": "2026-12-31 20:00:00"
-    }
-   ],
-   "lat": 47.6751093,
-   "lng": -122.3481529,
-   "geoApprox": false
-  },
-  {
-   "id": 414201,
-   "slug": "all-ages-nye-glow-party",
-   "title": "All Ages NYE Glow Party",
-   "url": "https://www.parentmap.com/calendar/all-ages-nye-glow-party/",
-   "website": "https://www.mosaicroomseattle.com/service-page/all-ages-nye-glow-party",
-   "description": "Family-Friendly New Year’s Eve Glow Party Ring in the New Year with a fun, festive celebration! This is a family-friendly New Year’s Eve party featuring music, dancing, glow vibes, games, and a New York countdown at 9 — perfect for all ages. Join us for: Glow dance party + music Drinks and snacks included A few games and activities 9:00 PM “New York” Ball Drop Countdown (Perfect for kids who want ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189289629-img_6502-1024x683-7f12f0e291eb-300x200.jpg",
-   "cost": "$14",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 412192,
-    "name": "Mosaic Room",
-    "address": "11742 15th Ave NE, Seattle, WA, 98125",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 19:30:00",
-     "end": "2026-12-31 21:30:00"
-    }
-   ],
-   "lat": 47.7154611,
-   "lng": -122.3121824,
-   "geoApprox": false
-  },
-  {
-   "id": 420057,
-   "slug": "new-years-needle",
-   "title": "New Year’s at the Needle",
-   "url": "https://www.parentmap.com/calendar/new-years-needle/",
-   "website": "https://www.spaceneedle.com/newyears",
-   "description": "Celebrate New Year’s Eve with the Space Needle at Seattle’s most iconic annual gathering. Alaska Airlines returns as the presenting sponsor of this legendary light and pyrotechnic show, drawing viewers from across the West Coast and beyond. This year’s New Year’s at the Needle features a stunning drone performance that illuminates the Seattle skyline, building to the largest structurally launched ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775157495878-nye-2-1aed0f7de15e-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 419200,
-    "name": "Space Needle",
-    "address": "400 Broad St, Seattle, WA, 98109-4607",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 20:00:00",
-     "end": "2026-12-31 23:59:00"
-    }
-   ],
-   "lat": 47.6205131,
-   "lng": -122.3493036,
-   "geoApprox": false
-  },
-  {
-   "id": 415053,
-   "slug": "magical-nye-rock-bowl",
-   "title": "NYE Rock & Bowl",
-   "url": "https://www.parentmap.com/calendar/magical-nye-rock-bowl/",
-   "website": "https://www.o5social.com/event/nye-neon-rock-bowl/",
-   "description": "Ring in 2027 at Ocean5 with Neon Nights Rock & Bowl! Celebrate New Year’s Eve with glowing lanes, a live DJ, and high-energy fun for all ages. Choose from three one-hour bowling sessions: 8:00–9:00 PM 9:30–10:30 PM 11:00 PM–Midnight Our final session will feature the midnight countdown on the big screens so you can celebrate the arrival of 2027 right from your lane! Enjoy food and drinks throughou",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775190226246-598704812_1482886283842840_6522823091488261953_n-f3bce74d6927-e1796242309115-300x262.jpg",
-   "cost": "$25",
-   "free": false,
-   "categories": [
-    "Arts + Culture",
-    "Play + Recreation",
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 415054,
-    "name": "Ocean5",
-    "address": "5268 Point Fosdick Drive Northwest, Gig Harbor, WA, 98335",
-    "city": "Gig Harbor"
-   },
-   "region": "South Sound",
-   "occurrences": [
-    {
-     "start": "2026-12-31 20:00:00",
-     "end": "2026-12-31 23:59:00"
-    }
-   ],
-   "lat": 47.29096,
-   "lng": -122.5779408,
-   "geoApprox": false
-  },
-  {
-   "id": 417345,
-   "slug": "new-years-eve-dance-nights",
-   "title": "New Year’s Eve Dance Nights",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-dance-nights/",
-   "website": "https://www.facebook.com/events/1067531266287241",
-   "description": "Get ready to dance your way into the new year with DJ Cide as your guide! Treat yourself to some special bites by De La Soil and a Copperworks craft cocktail before hitting the dance floor, which starts at 8pm. We will be handing out festive noisemakers and glow sticks and staying up late, keeping the dance floor moving all the way until 12:30am. We will also have a photo op area set up to help yo",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185113057-copperworks-kenmore-new-years-eve-dance-party-044d67bc68d6-300x375.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 416350,
-    "name": "Copperworks Distilling – Kenmore",
-    "address": "7324 NE 175th St, Suite A, Kenmore, WA, 98028",
-    "city": "Kenmore"
-   },
-   "region": "Eastside",
-   "occurrences": [
-    {
-     "start": "2026-12-31 20:00:00",
-     "end": "2026-12-31 23:59:00"
-    }
-   ],
-   "lat": 47.7567626,
-   "lng": -122.2417284,
-   "geoApprox": true
-  },
-  {
-   "id": 470162,
-   "slug": "nye-all-ages-viewing-cruise",
-   "title": "NYE All-Ages Viewing Cruise",
-   "url": "https://www.parentmap.com/calendar/nye-all-ages-viewing-cruise/",
-   "website": "https://www.argosycruises.com/cruises/new-years-eve-cruises",
-   "description": "Looking for a family-friendly way to celebrate New Year’s Eve? Skip the late-night crowds and join us for a cozy evening on the water! Enjoy beautiful views of the Seattle skyline, sip on hot cocoa, and count down to midnight as fireworks light up the sky above the Space Needle. A festive, relaxed, and totally unique way for families and friends to welcome the new year together! INCLUDES Selfie St",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Screenshot-2026-11-03-130057-300x241.png",
-   "cost": "$3 – $109",
-   "free": false,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 415829,
-    "name": "AGC Marina – Argosy Cruises Lake Union",
-    "address": "1200 Westlake Ave, Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2026-12-31 22:30:00",
-     "end": "2027-01-01 00:30:00"
-    }
-   ],
-   "lat": 47.6299519,
-   "lng": -122.3389143,
-   "geoApprox": false
-  },
-  {
-   "id": 10082384,
-   "slug": "37691",
-   "title": "Washington State Parks Free Day",
-   "url": "https://www.parentmap.com/calendar/37691/2027-01-01/",
-   "website": "https://discoverpass.wa.gov/about-pass/free-ways-visit/free-parking-days",
-   "description": "Mark your calendars! Every year, your state lands agencies are allowed to designate 12 days when a Discover Pass is not required to park on lands managed by State Parks, Washington Department of Natural Resources and Washington Department of Fish & Wildlife. For 2027, those dates and the special days they honor are: 2027 Discover Pass free days: Friday, Jan. 1 – New Year’s Day Monday, Jan. 18 – Ma",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192707745-unnamed---2025-11-18t171507393-34d6b932edf4-300x200.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Education + Learning"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": null,
-   "region": "Pacific Northwest",
-   "occurrences": [
-    {
-     "start": "2027-01-01 07:00:00",
-     "end": "2027-01-01 21:00:00"
-    },
-    {
-     "start": "2027-01-18 07:00:00",
-     "end": "2027-01-18 21:00:00"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "geoApprox": false
-  },
-  {
-   "id": 418980,
-   "slug": "42127",
-   "title": "First Day Hikes in Washington State Parks",
-   "url": "https://www.parentmap.com/calendar/42127/",
-   "website": "https://parks.wa.gov/find-activity/activity-search/first-day-hikes",
-   "description": "Ring in the New Year with Washington State Parks! First Day Hikes offer an experience for everyone to get outside and enjoy our beautiful state parks. Participate in staff-led and self-guided hikes, snowshoe excursions, trail rides and more at 30+ parks on New Year’s Day. When you are done, don’t forget to pick up your free, collectible Washington State Parks 2027 First Day Hikes button! All hikes",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189676006-1stdayhike-3ef8e7f3bf1e-300x225.jpeg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Education + Learning",
-    "Play + Recreation"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": null,
-   "region": "Pacific Northwest",
-   "occurrences": [
-    {
-     "start": "2027-01-01 09:00:00",
-     "end": "2027-01-01 16:00:00"
-    }
-   ],
-   "lat": null,
-   "lng": null,
-   "geoApprox": false
-  },
-  {
-   "id": 10068339,
-   "slug": "gingerbread-village-s2-2",
-   "title": "Gingerbread Village",
-   "url": "https://www.parentmap.com/calendar/gingerbread-village-s2-2/2027-01-01/",
-   "website": "https://www.breakthrought1d.org/greaternorthwest/2026/08/27/sheraton-grand-seattle-gingerbread-village/",
-   "description": "We are thrilled to share that the 32nd Annual Sheraton Grand Seattle Gingerbread Village is back again later this year! Gingerbread Village is a cherished tradition benefitting Breakthrough T1D and type 1 diabetes (T1D) research. The process begins months in advance. Architects submit detailed schematics before the Sheraton chefs bake the gingerbread foundation for these 6-foot-tall masterpieces. ",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775186609614-gingerbread-village-2024-london-england-2-cc-sheraton-grand-seattle-4b23e506cc34-300x169.jpg",
-   "cost": "Free",
-   "free": true,
-   "categories": [
-    "Seasonal + Holiday"
-   ],
-   "ages": [],
-   "virtual": false,
-   "venue": {
-    "id": 416584,
-    "name": "Sheraton Grand Seattle",
-    "address": "1400 6th Ave, Seattle, WA, 98101",
-    "city": "Seattle"
-   },
-   "region": "Seattle",
-   "occurrences": [
-    {
-     "start": "2027-01-01 09:00:00",
-     "end": "2027-01-01 23:00:00"
-    }
-   ],
-   "lat": 47.611069,
-   "lng": -122.334003,
    "geoApprox": false
   },
   {
@@ -3507,6 +733,73 @@
    ],
    "lat": 47.307396,
    "lng": -122.5173957,
+   "geoApprox": false
+  },
+  {
+   "id": 10066548,
+   "slug": "29th-annual-model-train-festival",
+   "title": "Annual Model Train Festival",
+   "url": "https://www.parentmap.com/calendar/29th-annual-model-train-festival/2027-01-01/",
+   "website": "https://www.washingtonhistory.org/event/mtf-event-30/",
+   "description": "Celebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum! Join us for a beloved Tacoma holiday tradition that brings history and imagination to life for all ages. Explore intricate model train layouts, enjoy hands-on family activities, watch train films in the auditorium, and capture memories at festive photo stations. Whether you’re a lifelong rai",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192837811-150-dpi-3-inch-blond-girl-with-model-train-99b1a422f924-300x200.jpg",
+   "cost": "$5 – $11",
+   "free": false,
+   "categories": [
+    "Arts + Culture",
+    "Play + Recreation",
+    "Festivals + Community"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 410856,
+    "name": "Washington State History Museum",
+    "address": "1911 Pacific Ave, Tacoma, WA, 98402-3109",
+    "city": "Tacoma"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 10:00:00",
+     "end": "2027-01-01 17:00:00"
+    }
+   ],
+   "lat": 47.2447212,
+   "lng": -122.4360881,
+   "geoApprox": false
+  },
+  {
+   "id": 10075543,
+   "slug": "bellevue-downtown-ice-rink-0-s9",
+   "title": "Bellevue Downtown Ice Rink",
+   "url": "https://www.parentmap.com/calendar/bellevue-downtown-ice-rink-0-s9/2027-01-01/",
+   "website": "https://www.bellevueicerink.com/",
+   "description": "Seasonal ice skating returns to Bellevue Downtown Park at the Bellevue Downtown Ice Rink presented by Symetra! Enjoy festive themed skate days, holiday fun, and memorable moments on the ice for all ages. 29-year Bellevue holiday tradition The Bellevue Downtown Ice Rink presented by Symetra is the region’s largest seasonal ice skating experience, with more than 9,000 square feet of real ice.",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775190562768-master-banner-rink-image_no_logo-0d7ea56c3dd1-300x169.png",
+   "cost": "$12 – $24",
+   "free": false,
+   "categories": [
+    "Play + Recreation",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 411331,
+    "name": "Bellevue Downtown Park",
+    "address": "10201 NE 4th St, Bellevue, WA, 98004",
+    "city": "Bellevue"
+   },
+   "region": "Eastside",
+   "occurrences": [
+    {
+     "start": "2027-01-01 10:00:00",
+     "end": "2027-01-01 23:00:00"
+    }
+   ],
+   "lat": 47.6119407,
+   "lng": -122.2043878,
    "geoApprox": false
   },
   {
@@ -3747,6 +1040,75 @@
    "geoApprox": false
   },
   {
+   "id": 10072079,
+   "slug": "tulalip-lights-ice-s5",
+   "title": "Tulalip Lights & Ice",
+   "url": "https://www.parentmap.com/calendar/tulalip-lights-ice-s5/2027-01-01/",
+   "website": "https://www.quilcedavillage.com/TulalipLightsAndIce",
+   "description": "NOVEMBER 21, 2026 – JANUARY 10, 2027 Quil Ceda Village presents Tulalip Lights & Ice, a free-to-enter holiday event located at the Tulalip Amphitheatre featuring an ice-skating rink with real ice, holiday light display with over 10+ million lights, gifts and treats from local vendors, and fun activities for the whole family! Visit with Mr. & Mrs. Claus, The Grinch, and Buddy the Elf! Plus, enjoy a",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080050691-391655157_122110214720059906_5676837524220735427_n-331cd83f34d7-300x200.jpg",
+   "cost": "Free; ice skating $",
+   "free": true,
+   "categories": [
+    "Play + Recreation",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 415136,
+    "name": "Tulalip Amphitheatre",
+    "address": "10400 34th Ave NE, Tulalip, WA, 98271",
+    "city": "Tulalip"
+   },
+   "region": "North Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 12:00:00",
+     "end": "2027-01-01 22:30:00"
+    },
+    {
+     "start": "2027-01-02 12:00:00",
+     "end": "2027-01-02 22:30:00"
+    },
+    {
+     "start": "2027-01-03 12:00:00",
+     "end": "2027-01-03 22:30:00"
+    },
+    {
+     "start": "2027-01-04 12:00:00",
+     "end": "2027-01-04 22:30:00"
+    },
+    {
+     "start": "2027-01-05 12:00:00",
+     "end": "2027-01-05 22:30:00"
+    },
+    {
+     "start": "2027-01-06 12:00:00",
+     "end": "2027-01-06 22:30:00"
+    },
+    {
+     "start": "2027-01-07 12:00:00",
+     "end": "2027-01-07 22:30:00"
+    },
+    {
+     "start": "2027-01-08 12:00:00",
+     "end": "2027-01-08 22:30:00"
+    },
+    {
+     "start": "2027-01-09 12:00:00",
+     "end": "2027-01-09 22:30:00"
+    },
+    {
+     "start": "2027-01-10 12:00:00",
+     "end": "2027-01-10 22:30:00"
+    }
+   ],
+   "lat": 48.0656302,
+   "lng": -122.286878,
+   "geoApprox": true
+  },
+  {
    "id": 421995,
    "slug": "polar-bear-plunge-renton-henry-moses",
    "title": "Polar Bear Plunge in Renton (Henry Moses)",
@@ -3902,6 +1264,497 @@
    ],
    "lat": 47.8103242,
    "lng": -122.3774404,
+   "geoApprox": false
+  },
+  {
+   "id": 10061931,
+   "slug": "34328",
+   "title": "Renton’s Clam Lights",
+   "url": "https://www.parentmap.com/calendar/34328/2027-01-01/",
+   "website": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
+   "description": "Celebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park! Kick off the holiday season at Renton’s Clam Lights Opening Night Celebration! Join us as Gene Coulon Memorial Beach Park comes alive with twinkling lights, festive music, and holiday cheer for the whole family. Enjoy a tree lighting ceremony, holiday music atmosphere, and the arriva",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189909588-6x4a5615-5a22415c84dd-300x135.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 414354,
+    "name": "Gene Coulon Memorial Park",
+    "address": "1201 Lake Washington Blvd N, Renton, WA, 98056-2567",
+    "city": "Renton"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 16:00:00",
+     "end": "2027-01-01 21:00:00"
+    },
+    {
+     "start": "2027-01-02 16:00:00",
+     "end": "2027-01-02 21:00:00"
+    },
+    {
+     "start": "2027-01-03 16:00:00",
+     "end": "2027-01-03 21:00:00"
+    }
+   ],
+   "lat": 47.5069748,
+   "lng": -122.2025231,
+   "geoApprox": false
+  },
+  {
+   "id": 10079204,
+   "slug": "wildlanterns-at-woodland-park-zoo",
+   "title": "WildLanterns at Woodland Park Zoo",
+   "url": "https://www.parentmap.com/calendar/wildlanterns-at-woodland-park-zoo/2027-01-01/",
+   "website": "https://www.zoo.org/wildlanterns",
+   "description": "From Antarctica to Africa: A World of Discovery Awaits! One planet. Seven continents. Endless wonder. Step into a world of light and wonder as WildLanterns presented by Kaiser Permanente takes guests on an unforgettable adventure across the seven continents and beneath the ocean’s surface. From the frozen realms of Antarctica to the vibrant rainforests of South America, every turn reveals breathta",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185756265-unnamed---2024-10-15t154035812-8e8a6eb1f8a0-300x225.jpg",
+   "cost": "Free – $55",
+   "free": true,
+   "categories": [
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 410860,
+    "name": "Woodland Park Zoo",
+    "address": "5500 Phinney Ave N, Seattle, WA, 98103",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-01 16:00:00",
+     "end": "2027-01-01 21:00:00"
+    },
+    {
+     "start": "2027-01-02 16:00:00",
+     "end": "2027-01-02 21:00:00"
+    },
+    {
+     "start": "2027-01-03 16:00:00",
+     "end": "2027-01-03 21:00:00"
+    },
+    {
+     "start": "2027-01-07 16:00:00",
+     "end": "2027-01-07 21:00:00"
+    },
+    {
+     "start": "2027-01-08 16:00:00",
+     "end": "2027-01-08 21:00:00"
+    },
+    {
+     "start": "2027-01-09 16:00:00",
+     "end": "2027-01-09 21:00:00"
+    },
+    {
+     "start": "2027-01-10 16:00:00",
+     "end": "2027-01-10 21:00:00"
+    },
+    {
+     "start": "2027-01-14 16:00:00",
+     "end": "2027-01-14 21:00:00"
+    },
+    {
+     "start": "2027-01-15 16:00:00",
+     "end": "2027-01-15 21:00:00"
+    },
+    {
+     "start": "2027-01-16 16:00:00",
+     "end": "2027-01-16 21:00:00"
+    },
+    {
+     "start": "2027-01-17 16:00:00",
+     "end": "2027-01-17 21:00:00"
+    }
+   ],
+   "lat": 47.6685211,
+   "lng": -122.3528737,
+   "geoApprox": false
+  },
+  {
+   "id": 10082228,
+   "slug": "the-toy-room-holiday-pop-up-at-fog-room",
+   "title": "The Toy Room Holiday Pop-up at Fog Room",
+   "url": "https://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2027-01-01/",
+   "website": "https://www.fogroomseattle.com/the-toy-room/",
+   "description": "Rediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by Hilton! From November 15, 2026, through January 3, 2027, Fog Room Rooftop Lounge transforms into a whimsical, vintage toy shop-inspired holiday wonderland, complete with nostalgic décor, festive cocktails, seasonal bites and sweeping views of ",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Toy-Room-Teaser-Assets-6-300x169.png",
+   "cost": "Free; items for purchase",
+   "free": true,
+   "categories": [
+    "Seasonal + Holiday"
+   ],
+   "ages": [
+    "Adults"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 473821,
+    "name": "Fog Room Rooftop Lounge",
+    "address": "1610 2nd Ave, Seattle, WA, 98101",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-01 16:00:00",
+     "end": "2027-01-01 23:59:00"
+    },
+    {
+     "start": "2027-01-02 16:00:00",
+     "end": "2027-01-02 23:59:00"
+    },
+    {
+     "start": "2027-01-03 16:00:00",
+     "end": "2027-01-03 23:59:00"
+    }
+   ],
+   "lat": 47.6109352,
+   "lng": -122.3401156,
+   "geoApprox": false
+  },
+  {
+   "id": 10073422,
+   "slug": "garden-dlights",
+   "title": "Garden d’Lights",
+   "url": "https://www.parentmap.com/calendar/garden-dlights/2027-01-01/",
+   "website": "https://bellevuebotanical.org/garden-dlights/",
+   "description": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights in whimsical shapes of plants, flowers, birds, animals, and cascading waterfalls, all set amid the Garden’s natural beauty. Now celebrating its 32nd year, this beloved family event continues to enchant visitors with festive charm and imagin",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775152545438-gdl-2017-rr-024-andi-saiorse-caoilinn-e-smaller-fc51bc150614-300x200.jpg",
+   "cost": "$5 – $10",
+   "free": false,
+   "categories": [
+    "Play + Recreation",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 410784,
+    "name": "Bellevue Botanical Garden",
+    "address": "12001 Main St, Bellevue, WA, 98005-3529",
+    "city": "Bellevue"
+   },
+   "region": "Eastside",
+   "occurrences": [
+    {
+     "start": "2027-01-01 16:30:00",
+     "end": "2027-01-01 21:00:00"
+    },
+    {
+     "start": "2027-01-02 16:30:00",
+     "end": "2027-01-02 21:00:00"
+    },
+    {
+     "start": "2027-01-03 16:30:00",
+     "end": "2027-01-03 21:00:00"
+    }
+   ],
+   "lat": 47.6091443,
+   "lng": -122.179506,
+   "geoApprox": false
+  },
+  {
+   "id": 10073507,
+   "slug": "56485-2",
+   "title": "Zoolights",
+   "url": "https://www.parentmap.com/calendar/56485-2/2027-01-01/",
+   "website": "https://www.pdza.org/event/zoolights/",
+   "description": "Stroll through a magical world with over 1.5 million sparkling lights. A classic holiday tradition, Zoolights has dazzled our community for 39 years. Our aquariums are closed and animals are sleeping during Zoolights. Visit during the day to see your favorite animals. Closed Dec. 24 & 25. Zoolights is presented by BECU. See the zoo transform into a colorful winter wonderland with over 1.5 million ",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079644677-kgc_66212-bc4fcc003c7e-300x196.jpg",
+   "cost": "$2 – $20",
+   "free": false,
+   "categories": [
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 411987,
+    "name": "Point Defiance Zoo & Aquarium",
+    "address": "5400 N Pearl St, Tacoma, WA, 98407-3224",
+    "city": "Tacoma"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 16:30:00",
+     "end": "2027-01-01 22:00:00"
+    },
+    {
+     "start": "2027-01-02 16:30:00",
+     "end": "2027-01-02 22:00:00"
+    },
+    {
+     "start": "2027-01-03 16:30:00",
+     "end": "2027-01-03 22:00:00"
+    }
+   ],
+   "lat": 47.3050982,
+   "lng": -122.5209595,
+   "geoApprox": false
+  },
+  {
+   "id": 10073470,
+   "slug": "redmond-lights",
+   "title": "Redmond Lights",
+   "url": "https://www.parentmap.com/calendar/redmond-lights/2027-01-01/",
+   "website": "https://www.redmond.gov/1139/Redmond-Lights",
+   "description": "A free, month-long celebration of light and art in Downtown Park & Esterra Park. Saturday, Dec. 5, 2026 – Monday, Jan. 4, 2027 Image sourced from event organizer.",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/10/admin-ajax-300x150.jpg",
+   "cost": "",
+   "free": false,
+   "categories": [
+    "Arts + Culture",
+    "Festivals + Community",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": null,
+   "region": "Pacific Northwest",
+   "occurrences": [
+    {
+     "start": "2027-01-01 17:00:00",
+     "end": "2027-01-01 23:00:00"
+    },
+    {
+     "start": "2027-01-02 17:00:00",
+     "end": "2027-01-02 23:00:00"
+    },
+    {
+     "start": "2027-01-03 17:00:00",
+     "end": "2027-01-03 23:00:00"
+    },
+    {
+     "start": "2027-01-04 17:00:00",
+     "end": "2027-01-04 23:00:00"
+    }
+   ],
+   "lat": null,
+   "lng": null,
+   "geoApprox": false
+  },
+  {
+   "id": 10071846,
+   "slug": "18360-s2",
+   "title": "Fantasy Lights",
+   "url": "https://www.parentmap.com/calendar/18360-s2/2027-01-01/",
+   "website": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
+   "description": "Fantasy Lights at Spanaway Park is the largest holiday drive-through display in the Northwest, featuring nearly 300 elaborate displays and thousands of sparkling lights. The beautiful 2-mile drive along Spanaway Lake has become a memorable tradition for the entire family. Open Daily: 5:30-9:00 p.m. | November 27, 2026 – January 3, 2027 Our show will run every night, including holidays, from Novemb",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080218180-141218_fantasylights_62-df40dbe6b281-300x200.jpg",
+   "cost": "$10 – $20",
+   "free": false,
+   "categories": [
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 413842,
+    "name": "Spanaway Park",
+    "address": "1000 Military Road South, Spanaway, WA, 98387",
+    "city": "Spanaway"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 17:30:00",
+     "end": "2027-01-01 21:00:00"
+    },
+    {
+     "start": "2027-01-02 17:30:00",
+     "end": "2027-01-02 21:00:00"
+    },
+    {
+     "start": "2027-01-03 17:30:00",
+     "end": "2027-01-03 21:00:00"
+    }
+   ],
+   "lat": 47.122246,
+   "lng": -122.446292,
+   "geoApprox": false
+  },
+  {
+   "id": 10088190,
+   "slug": "shorelights-winter-light-display-0",
+   "title": "ShoreLights Winter Light Display",
+   "url": "https://www.parentmap.com/calendar/shorelights-winter-light-display-0/2027-01-01/",
+   "website": "https://www.destinationshoreline.com/shorelights",
+   "description": "About ShoreLights Celebrate the magic of the season at ShoreLights, a free, family-friendly holiday lights experience located near Shoreline City Hall. Wander through a sparkling winter wonderland filled with glowing installations, twinkling trees, and festive displays that light up the night. Bundle up, bring your loved ones, and make ShoreLights part of your holiday season. Special Dates: Visit ",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080066777-shorelights2025-2690-155cba677ff7-300x200.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Play + Recreation",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 413304,
+    "name": "Park at Town Center (Shoreline)",
+    "address": "17560 Aurora Ave N, Shoreline, WA, 98133",
+    "city": "Shoreline"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-01 17:30:00",
+     "end": "2027-01-01 21:00:00"
+    },
+    {
+     "start": "2027-01-02 17:30:00",
+     "end": "2027-01-02 21:00:00"
+    }
+   ],
+   "lat": 47.7568058,
+   "lng": -122.3460534,
+   "geoApprox": false
+  },
+  {
+   "id": 10075771,
+   "slug": "holiday-docks",
+   "title": "Holiday on the Docks",
+   "url": "https://www.parentmap.com/calendar/holiday-docks/2027-01-01/",
+   "website": "https://www.edmondsholidays.com/holidaycalendar/holiday-on-the-docks",
+   "description": "Visit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January 3rd.",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079862448-holiday-on-the-docks-a1b793741da0-300x225.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 425856,
+    "name": "Port of Edmonds Marina",
+    "address": "358 Admiral Way, Edmonds, WA, 98020",
+    "city": "Edmonds"
+   },
+   "region": "North Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 18:00:00",
+     "end": "2027-01-01 21:30:00"
+    },
+    {
+     "start": "2027-01-02 18:00:00",
+     "end": "2027-01-02 21:30:00"
+    },
+    {
+     "start": "2027-01-03 18:00:00",
+     "end": "2027-01-03 21:30:00"
+    }
+   ],
+   "lat": 47.8091423,
+   "lng": -122.3883575,
+   "geoApprox": false
+  },
+  {
+   "id": 10068536,
+   "slug": "tacoma-light-trail",
+   "title": "Tacoma Light Trail",
+   "url": "https://www.parentmap.com/calendar/tacoma-light-trail/2027-01-01/",
+   "website": "https://www.tacomalighttrail.org/",
+   "description": "The Tacoma Light Trail is a free annual winter festival of light art in downtown Tacoma that feature outdoor performances, dragon parades, lumens concerts, a lighted bike ride, illuminated art throughout downtown, and much more. It will start with workshops and events in November and finish with the light trail and events on Dec 31, 2026 – January 17, 2027.",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/1-300x300.png",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Arts + Culture",
+    "Festivals + Community",
+    "Seasonal + Holiday"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 422003,
+    "name": "Tollefson Plaza",
+    "address": "Commerce Street, Tacoma, WA, 98402",
+    "city": "Tacoma"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-01 18:00:00",
+     "end": "2027-01-01 22:00:00"
+    },
+    {
+     "start": "2027-01-02 18:00:00",
+     "end": "2027-01-02 22:00:00"
+    },
+    {
+     "start": "2027-01-03 18:00:00",
+     "end": "2027-01-03 22:00:00"
+    },
+    {
+     "start": "2027-01-04 18:00:00",
+     "end": "2027-01-04 22:00:00"
+    },
+    {
+     "start": "2027-01-05 18:00:00",
+     "end": "2027-01-05 22:00:00"
+    },
+    {
+     "start": "2027-01-06 18:00:00",
+     "end": "2027-01-06 22:00:00"
+    },
+    {
+     "start": "2027-01-07 18:00:00",
+     "end": "2027-01-07 22:00:00"
+    },
+    {
+     "start": "2027-01-08 18:00:00",
+     "end": "2027-01-08 22:00:00"
+    },
+    {
+     "start": "2027-01-09 18:00:00",
+     "end": "2027-01-09 22:00:00"
+    },
+    {
+     "start": "2027-01-10 18:00:00",
+     "end": "2027-01-10 22:00:00"
+    },
+    {
+     "start": "2027-01-11 18:00:00",
+     "end": "2027-01-11 22:00:00"
+    },
+    {
+     "start": "2027-01-12 18:00:00",
+     "end": "2027-01-12 22:00:00"
+    },
+    {
+     "start": "2027-01-13 18:00:00",
+     "end": "2027-01-13 22:00:00"
+    },
+    {
+     "start": "2027-01-14 18:00:00",
+     "end": "2027-01-14 22:00:00"
+    },
+    {
+     "start": "2027-01-15 18:00:00",
+     "end": "2027-01-15 22:00:00"
+    },
+    {
+     "start": "2027-01-16 18:00:00",
+     "end": "2027-01-16 22:00:00"
+    },
+    {
+     "start": "2027-01-17 18:00:00",
+     "end": "2027-01-17 22:00:00"
+    }
+   ],
+   "lat": 47.2475006,
+   "lng": -122.4381174,
    "geoApprox": false
   },
   {
@@ -4158,6 +2011,10 @@
     {
      "start": "2027-01-30 09:00:00",
      "end": "2027-01-30 18:00:00"
+    },
+    {
+     "start": "2027-01-31 09:00:00",
+     "end": "2027-01-31 18:00:00"
     }
    ],
    "lat": 47.6085444,
@@ -4247,6 +2104,102 @@
    "geoApprox": false
   },
   {
+   "id": 10060159,
+   "slug": "exquisite-creatures-exhibit",
+   "title": "‘Exquisite Creatures’ Exhibit",
+   "url": "https://www.parentmap.com/calendar/exquisite-creatures-exhibit/2027-01-02/",
+   "website": "https://widgets.bokun.io/online-sales/b036b8a2-1b85-4b00-b85c-4c075b2da68e/experience/1070505",
+   "description": "“Exquisite Creatures” is an immersive journey that challenges your perception of the natural world. Far from a typical museum display, this exhibit presents thousands of real specimens — from brilliantly colored insects and exotic fish to striking minerals and delicate plants — as works of art. Step into a world where art, nature and science converge. “Exquisite Creatures” is a stunning exhibition",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192841068-screenshot-2026-01-06-141029-54573a414224-300x189.jpg",
+   "cost": "$28 – $34",
+   "free": false,
+   "categories": [
+    "Arts + Culture"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 423628,
+    "name": "Exquisite Creatures Exhibit",
+    "address": "Alaskan Way 900, Seattle, WA, 98104",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-02 10:00:00",
+     "end": "2027-01-02 17:00:00"
+    },
+    {
+     "start": "2027-01-04 10:00:00",
+     "end": "2027-01-04 17:00:00"
+    },
+    {
+     "start": "2027-01-05 10:00:00",
+     "end": "2027-01-05 17:00:00"
+    },
+    {
+     "start": "2027-01-07 10:00:00",
+     "end": "2027-01-07 17:00:00"
+    },
+    {
+     "start": "2027-01-09 10:00:00",
+     "end": "2027-01-09 17:00:00"
+    },
+    {
+     "start": "2027-01-11 10:00:00",
+     "end": "2027-01-11 17:00:00"
+    },
+    {
+     "start": "2027-01-12 10:00:00",
+     "end": "2027-01-12 17:00:00"
+    },
+    {
+     "start": "2027-01-14 10:00:00",
+     "end": "2027-01-14 17:00:00"
+    },
+    {
+     "start": "2027-01-16 10:00:00",
+     "end": "2027-01-16 17:00:00"
+    },
+    {
+     "start": "2027-01-18 10:00:00",
+     "end": "2027-01-18 17:00:00"
+    },
+    {
+     "start": "2027-01-19 10:00:00",
+     "end": "2027-01-19 17:00:00"
+    },
+    {
+     "start": "2027-01-21 10:00:00",
+     "end": "2027-01-21 17:00:00"
+    },
+    {
+     "start": "2027-01-23 10:00:00",
+     "end": "2027-01-23 17:00:00"
+    },
+    {
+     "start": "2027-01-25 10:00:00",
+     "end": "2027-01-25 17:00:00"
+    },
+    {
+     "start": "2027-01-26 10:00:00",
+     "end": "2027-01-26 17:00:00"
+    },
+    {
+     "start": "2027-01-28 10:00:00",
+     "end": "2027-01-28 17:00:00"
+    },
+    {
+     "start": "2027-01-30 10:00:00",
+     "end": "2027-01-30 17:00:00"
+    }
+   ],
+   "lat": 47.6035927,
+   "lng": -122.3381152,
+   "geoApprox": false
+  },
+  {
    "id": 10066101,
    "slug": "sct-presents-chicka-chicka-boom-boom-the-holiday-show-5",
    "title": "SCT Presents ‘Chicka Chicka Boom Boom: The Holiday Show’",
@@ -4277,6 +2230,48 @@
    ],
    "lat": 47.6204553,
    "lng": -122.3522573,
+   "geoApprox": false
+  },
+  {
+   "id": 10082370,
+   "slug": "a-very-merry-tropical-holiday-display",
+   "title": "A Very Merry Tropical Holiday Display",
+   "url": "https://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2027-01-02/",
+   "website": "https://www.parkstacoma.gov/event/winter-flower-show/",
+   "description": "December 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical foliage and whimsical touches throughout our historical conservatory. The conservatory highlights the beauty of the seasons with four distinctive displays each year. As we plan each show, we think of a theme that reminds us to breathe in magical",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Winter_Flower_Show_1920x1080-Copy-300x169.jpg",
+   "cost": "$3",
+   "free": false,
+   "categories": [
+    "Arts + Culture",
+    "Seasonal + Holiday"
+   ],
+   "ages": [
+    "Toddlers + Preschoolers",
+    "Elementary",
+    "Tweens + Teens",
+    "Adults"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 416919,
+    "name": "W.W. Seymour Botanical Conservatory",
+    "address": "316 S G St, Tacoma, WA, 98405-4733",
+    "city": "Tacoma"
+   },
+   "region": "South Sound",
+   "occurrences": [
+    {
+     "start": "2027-01-02 10:00:00",
+     "end": "2027-01-02 15:00:00"
+    },
+    {
+     "start": "2027-01-03 10:00:00",
+     "end": "2027-01-03 15:00:00"
+    }
+   ],
+   "lat": 47.2602929,
+   "lng": -122.448237,
    "geoApprox": false
   },
   {
@@ -4469,6 +2464,10 @@
     {
      "start": "2027-01-30 11:00:00",
      "end": "2027-01-30 13:00:00"
+    },
+    {
+     "start": "2027-01-31 11:00:00",
+     "end": "2027-01-31 13:00:00"
     }
    ],
    "lat": 46.7544085,
@@ -4605,6 +2604,10 @@
     {
      "start": "2027-01-30 12:00:00",
      "end": "2027-01-30 13:00:00"
+    },
+    {
+     "start": "2027-01-31 12:00:00",
+     "end": "2027-01-31 13:00:00"
     }
    ],
    "lat": 48.0197794,
@@ -4699,6 +2702,10 @@
     {
      "start": "2027-01-30 12:00:00",
      "end": "2027-01-30 18:00:00"
+    },
+    {
+     "start": "2027-01-31 12:00:00",
+     "end": "2027-01-31 18:00:00"
     }
    ],
    "lat": 47.6109217,
@@ -4838,6 +2845,10 @@
     {
      "start": "2027-01-30 12:00:00",
      "end": "2027-01-30 19:30:00"
+    },
+    {
+     "start": "2027-01-31 12:00:00",
+     "end": "2027-01-31 19:30:00"
     }
    ],
    "lat": null,
@@ -4984,11 +2995,96 @@
     {
      "start": "2027-01-30 14:00:00",
      "end": "2027-01-30 15:00:00"
+    },
+    {
+     "start": "2027-01-31 14:00:00",
+     "end": "2027-01-31 15:00:00"
     }
    ],
    "lat": 48.0197794,
    "lng": -122.0660914,
    "geoApprox": true
+  },
+  {
+   "id": 10064924,
+   "slug": "disneys-beauty-and-the-beast-at-the-paramount-theatre",
+   "title": "Disney’s ‘Beauty and the Beast’ at the Paramount Theatre",
+   "url": "https://www.parentmap.com/calendar/disneys-beauty-and-the-beast-at-the-paramount-theatre/2027-01-02/1/",
+   "website": "https://seattle.broadway.com/shows/disneys-beauty-and-the-beast/",
+   "description": "Be Our Guest at Disney’s enchanting and beloved musical of Beauty and the Beast, the breathtaking musical filled with the romance and grandeur audiences know and love. This enchanting and timeless tale has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our G",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/S5-KyraBelleJohnsonandFergieL.Philippe.Disney27sBeautyandtheBeast.PhotobyMatthewMurphy.28c29Disney-300x200.jpg",
+   "cost": "Starting at $",
+   "free": false,
+   "categories": [
+    "Arts + Culture"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 412280,
+    "name": "Paramount Theatre",
+    "address": "911 Pine St, Seattle, WA, 98101-1818",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-02 14:00:00",
+     "end": "2027-01-02 16:30:00"
+    },
+    {
+     "start": "2027-01-02 19:30:00",
+     "end": "2027-01-02 22:00:00"
+    },
+    {
+     "start": "2027-01-03 13:00:00",
+     "end": "2027-01-03 15:30:00"
+    },
+    {
+     "start": "2027-01-03 18:30:00",
+     "end": "2027-01-03 21:00:00"
+    }
+   ],
+   "lat": 47.6132449,
+   "lng": -122.331356,
+   "geoApprox": false
+  },
+  {
+   "id": 10064140,
+   "slug": "tps-center-theatre-presents-a-klingon-christmas-carol",
+   "title": "TPS Center Theatre Presents ‘A Klingon Christmas Carol’",
+   "url": "https://www.parentmap.com/calendar/tps-center-theatre-presents-a-klingon-christmas-carol/2027-01-02/",
+   "website": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
+   "description": "Scrooge has no honor, nor any courage. Can three ghosts help him to become the true warrior he ought to be in time to save Tiny Tim from a horrible fate? Performed in the original Klingon with English supertitles, and narrative analysis from The Vulcan Institute of Cultural Anthropology. The Dickens classic tale of ghosts and redemption adapted to reflect the Warrior Code of Honor and then transla",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/Latitude-KCC-Dec2026-Social-Square-1-300x300.png",
+   "cost": "$45 – $65",
+   "free": false,
+   "categories": [
+    "Arts + Culture",
+    "Seasonal + Holiday"
+   ],
+   "ages": [
+    "Elementary",
+    "Tweens + Teens",
+    "Adults"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 413907,
+    "name": "The Center Theatre at Seattle Center",
+    "address": "305 Harrison St, Seattle, WA, 98109-4623",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-02 14:00:00",
+     "end": "2027-01-02 16:00:00"
+    }
+   ],
+   "lat": 47.621462,
+   "lng": -122.3509886,
+   "geoApprox": false
   },
   {
    "id": 10088163,
@@ -5098,6 +3194,10 @@
     {
      "start": "2027-01-30 15:00:00",
      "end": "2027-01-30 18:00:00"
+    },
+    {
+     "start": "2027-01-31 15:00:00",
+     "end": "2027-01-31 18:00:00"
     }
    ],
    "lat": 47.6085444,
@@ -5210,6 +3310,10 @@
     {
      "start": "2027-01-30 16:00:00",
      "end": "2027-01-30 16:30:00"
+    },
+    {
+     "start": "2027-01-31 16:00:00",
+     "end": "2027-01-31 16:30:00"
     }
    ],
    "lat": 47.3303252,
@@ -5469,6 +3573,10 @@
     {
      "start": "2027-01-24 10:00:00",
      "end": "2027-01-24 16:00:00"
+    },
+    {
+     "start": "2027-01-31 10:00:00",
+     "end": "2027-01-31 16:00:00"
     }
    ],
    "lat": 47.6035927,
@@ -5572,6 +3680,176 @@
    ],
    "lat": 47.6204553,
    "lng": -122.3522573,
+   "geoApprox": false
+  },
+  {
+   "id": 10089340,
+   "slug": "arcade-at-north-bellevue-community-center",
+   "title": "Arcade at North Bellevue Community Center",
+   "url": "https://www.parentmap.com/calendar/arcade-at-north-bellevue-community-center/2027-01-04/",
+   "website": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog/index/58a70ff9f62905d72d8d32cc84f159d2?filter=c2VhcmNoPXBhcmxvcg==",
+   "description": "Enjoy our free Arcade all day long! Featuring over 30 games, phone chargers, free Wi-Fi, a vast boardgame collection, vending machines and more. Hours: Monday–Thursday 8:30 AM–8:30 PM; Friday 8:30 AM–5:30 PM; Saturday 8:30 AM–2:30 PM; Sunday closed",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/IMG_0075-2048x1536-1-300x225.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Play + Recreation"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 412365,
+    "name": "North Bellevue Community Center",
+    "address": "4063 148th Ave NE, Bellevue, WA, 98007-3118",
+    "city": "Bellevue"
+   },
+   "region": "Eastside",
+   "occurrences": [
+    {
+     "start": "2027-01-04 08:30:00",
+     "end": "2027-01-04 20:30:00"
+    },
+    {
+     "start": "2027-01-05 08:30:00",
+     "end": "2027-01-05 20:30:00"
+    },
+    {
+     "start": "2027-01-06 08:30:00",
+     "end": "2027-01-06 20:30:00"
+    },
+    {
+     "start": "2027-01-07 08:30:00",
+     "end": "2027-01-07 20:30:00"
+    },
+    {
+     "start": "2027-01-11 08:30:00",
+     "end": "2027-01-11 20:30:00"
+    },
+    {
+     "start": "2027-01-12 08:30:00",
+     "end": "2027-01-12 20:30:00"
+    },
+    {
+     "start": "2027-01-13 08:30:00",
+     "end": "2027-01-13 20:30:00"
+    },
+    {
+     "start": "2027-01-14 08:30:00",
+     "end": "2027-01-14 20:30:00"
+    },
+    {
+     "start": "2027-01-19 08:30:00",
+     "end": "2027-01-19 20:30:00"
+    },
+    {
+     "start": "2027-01-20 08:30:00",
+     "end": "2027-01-20 20:30:00"
+    },
+    {
+     "start": "2027-01-21 08:30:00",
+     "end": "2027-01-21 20:30:00"
+    },
+    {
+     "start": "2027-01-25 08:30:00",
+     "end": "2027-01-25 20:30:00"
+    },
+    {
+     "start": "2027-01-26 08:30:00",
+     "end": "2027-01-26 20:30:00"
+    },
+    {
+     "start": "2027-01-27 08:30:00",
+     "end": "2027-01-27 20:30:00"
+    },
+    {
+     "start": "2027-01-28 08:30:00",
+     "end": "2027-01-28 20:30:00"
+    }
+   ],
+   "lat": 47.6474719,
+   "lng": -122.1451015,
+   "geoApprox": false
+  },
+  {
+   "id": 10089775,
+   "slug": "murder-mystery-scavenger-hunt-4",
+   "title": "Murder Mystery Scavenger Hunt",
+   "url": "https://www.parentmap.com/calendar/murder-mystery-scavenger-hunt-4/2027-01-04/",
+   "website": "https://im-puzzled.com/products/chester-montes-murder-mystery-seattle",
+   "description": "Explore Seattle like never before. Chester Monte, the favorite to become Seattle’s next mayor, has been found dead hours before a live TV debate, and nobody saw a thing. Follow the clues past Seattle’s best landmarks, gather evidence, find potential murder weapons and question the six suspects to work out who the killer is. Get your team together and set off around Seattle, solving puzzles and unc",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/visit-listing-300x188.jpg",
+   "cost": "$28 – $38",
+   "free": false,
+   "categories": [
+    "Play + Recreation",
+    "Parent + Caregiver"
+   ],
+   "ages": [
+    "Toddlers + Preschoolers",
+    "Elementary",
+    "Tweens + Teens",
+    "Adults"
+   ],
+   "virtual": false,
+   "venue": {
+    "id": 412852,
+    "name": "Westlake Park",
+    "address": "401 Pine Street, Seattle, WA, 98101",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-04 09:00:00",
+     "end": "2027-01-04 21:00:00"
+    },
+    {
+     "start": "2027-01-05 09:00:00",
+     "end": "2027-01-05 21:00:00"
+    },
+    {
+     "start": "2027-01-07 09:00:00",
+     "end": "2027-01-07 21:00:00"
+    },
+    {
+     "start": "2027-01-11 09:00:00",
+     "end": "2027-01-11 21:00:00"
+    },
+    {
+     "start": "2027-01-12 09:00:00",
+     "end": "2027-01-12 21:00:00"
+    },
+    {
+     "start": "2027-01-14 09:00:00",
+     "end": "2027-01-14 21:00:00"
+    },
+    {
+     "start": "2027-01-18 09:00:00",
+     "end": "2027-01-18 21:00:00"
+    },
+    {
+     "start": "2027-01-19 09:00:00",
+     "end": "2027-01-19 21:00:00"
+    },
+    {
+     "start": "2027-01-21 09:00:00",
+     "end": "2027-01-21 21:00:00"
+    },
+    {
+     "start": "2027-01-25 09:00:00",
+     "end": "2027-01-25 21:00:00"
+    },
+    {
+     "start": "2027-01-26 09:00:00",
+     "end": "2027-01-26 21:00:00"
+    },
+    {
+     "start": "2027-01-28 09:00:00",
+     "end": "2027-01-28 21:00:00"
+    }
+   ],
+   "lat": 47.6109,
+   "lng": -122.3369,
    "geoApprox": false
   },
   {
@@ -6376,6 +4654,82 @@
    ],
    "lat": 47.385621,
    "lng": -122.2382205,
+   "geoApprox": false
+  },
+  {
+   "id": 10086394,
+   "slug": "coliseum-of-light-let-there-be-light",
+   "title": "Coliseum of Art: Let There Be Light",
+   "url": "https://www.parentmap.com/calendar/coliseum-of-light-let-there-be-light/2027-01-06/",
+   "website": "https://coliseumofart.org/let-there-be-light",
+   "description": "Seattle gets dark at 4:30. We’re turning the lights on. Let There Be Light fills the historic Coliseum at Fifth and Pike with light art: glowing sculpture, projection, and interactive pieces that respond to you. It’s all indoors, so the weather doesn’t matter. Come after work, on a weekend afternoon, or whenever the short days start to get to you. Admission is free. Stay five minutes or an hour. I",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-140531-300x300.png",
+   "cost": "Free",
+   "free": true,
+   "categories": [
+    "Festivals + Community"
+   ],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 477477,
+    "name": "The Coliseum",
+    "address": "500 Pike St, Seattle, 98101",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-06 14:00:00",
+     "end": "2027-01-06 20:00:00"
+    },
+    {
+     "start": "2027-01-07 14:00:00",
+     "end": "2027-01-07 20:00:00"
+    },
+    {
+     "start": "2027-01-08 14:00:00",
+     "end": "2027-01-08 20:00:00"
+    },
+    {
+     "start": "2027-01-13 14:00:00",
+     "end": "2027-01-13 20:00:00"
+    },
+    {
+     "start": "2027-01-14 14:00:00",
+     "end": "2027-01-14 20:00:00"
+    },
+    {
+     "start": "2027-01-15 14:00:00",
+     "end": "2027-01-15 20:00:00"
+    },
+    {
+     "start": "2027-01-20 14:00:00",
+     "end": "2027-01-20 20:00:00"
+    },
+    {
+     "start": "2027-01-21 14:00:00",
+     "end": "2027-01-21 20:00:00"
+    },
+    {
+     "start": "2027-01-22 14:00:00",
+     "end": "2027-01-22 20:00:00"
+    },
+    {
+     "start": "2027-01-27 14:00:00",
+     "end": "2027-01-27 20:00:00"
+    },
+    {
+     "start": "2027-01-28 14:00:00",
+     "end": "2027-01-28 20:00:00"
+    },
+    {
+     "start": "2027-01-29 14:00:00",
+     "end": "2027-01-29 20:00:00"
+    }
+   ],
+   "lat": 47.6109217,
+   "lng": -122.3355117,
    "geoApprox": false
   },
   {
@@ -7516,6 +5870,10 @@
     {
      "start": "2027-01-24 13:00:00",
      "end": "2027-01-24 15:30:00"
+    },
+    {
+     "start": "2027-01-31 13:00:00",
+     "end": "2027-01-31 15:30:00"
     }
    ],
    "lat": 47.5969138,
@@ -8036,6 +6394,10 @@
     {
      "start": "2027-01-30 10:00:00",
      "end": "2027-01-30 12:00:00"
+    },
+    {
+     "start": "2027-01-31 10:00:00",
+     "end": "2027-01-31 12:00:00"
     }
    ],
    "lat": 47.4249806,
@@ -9324,6 +7686,10 @@
     {
      "start": "2027-01-30 11:00:00",
      "end": "2027-01-30 19:00:00"
+    },
+    {
+     "start": "2027-01-31 11:00:00",
+     "end": "2027-01-31 17:00:00"
     }
    ],
    "lat": 47.2368872,
@@ -9457,6 +7823,10 @@
     {
      "start": "2027-01-30 10:00:00",
      "end": "2027-01-30 17:00:00"
+    },
+    {
+     "start": "2027-01-31 10:00:00",
+     "end": "2027-01-31 16:00:00"
     }
    ],
    "lat": 47.1843191,
@@ -9523,6 +7893,10 @@
     {
      "start": "2027-01-30 11:00:00",
      "end": "2027-01-30 18:00:00"
+    },
+    {
+     "start": "2027-01-31 11:00:00",
+     "end": "2027-01-31 18:00:00"
     }
    ],
    "lat": 47.621462,
@@ -9592,6 +7966,66 @@
    ],
    "lat": 47.9785953,
    "lng": -122.203016,
+   "geoApprox": false
+  },
+  {
+   "id": 480535,
+   "slug": "neighborhood-bird-outing-carkeek-park-sit-sip-and-scope",
+   "title": "Neighborhood Bird Outing: Carkeek Park Sit, Sip and Scope",
+   "url": "https://www.parentmap.com/calendar/neighborhood-bird-outing-carkeek-park-sit-sip-and-scope/",
+   "website": "https://birdsconnectsea.org/calendar/",
+   "description": "This event is open to ALL AGES! Neighborhood Bird Outings are open to all with no pre-registration required. Group size will vary. Outings occur rain or shine, though will be canceled for dangerous weather conditions. Please leave pets at home. Leaders: Jordan Juranek (she/her), Emily Sellinger (she/her) and Brett Eaton (he/him) NextGen Council members Meeting Point: 9am at Carkeek Park, parking l",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/scaled_512-300x200.jpg",
+   "cost": "Free",
+   "free": true,
+   "categories": [],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 412195,
+    "name": "Carkeek Park",
+    "address": "950 NW Carkeek Park Rd, Seattle, WA, 98177-4755",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-31 09:00:00",
+     "end": "2027-01-31 11:00:00"
+    }
+   ],
+   "lat": 47.7115538,
+   "lng": -122.3686512,
+   "geoApprox": false
+  },
+  {
+   "id": 482243,
+   "slug": "biodiversity-bash",
+   "title": "Biodiversity Bash",
+   "url": "https://www.parentmap.com/calendar/biodiversity-bash/",
+   "website": "https://www.burkemuseum.org/biodiversity-bash",
+   "description": "Join us for a day of activities for all ages! Find out more about biology research from Burke Museum staff, educators, and partners with real scientific specimens. Chat with UW researchers about bat teeth, fungi adaptations, bird wings, and more! Watch a snake dissection in our prep lab, explore ecosystems from around Washington state, learn about ancient reptiles at our Fossil Finders booth, and ",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/unnamed-1-300x200.jpg",
+   "cost": "$3 – $24",
+   "free": false,
+   "categories": [],
+   "ages": [],
+   "virtual": false,
+   "venue": {
+    "id": 410854,
+    "name": "Burke Museum",
+    "address": "4303 Memorial Way NE, Seattle, WA, 98195",
+    "city": "Seattle"
+   },
+   "region": "Seattle",
+   "occurrences": [
+    {
+     "start": "2027-01-31 10:00:00",
+     "end": "2027-01-31 17:00:00"
+    }
+   ],
+   "lat": 47.6605211,
+   "lng": -122.3115605,
    "geoApprox": false
   }
  ]
